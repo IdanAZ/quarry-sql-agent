@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarry · Governed SQL Agent</title>
+<meta name="description" content="Quarry turns plain-English questions into governed SQL over an enterprise identity and HR warehouse, with row and column security, masking, guardrails, cost preview and a full audit log. Portfolio demo with synthetic data.">
+<meta name="theme-color" content="#17201C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" role="banner">
+  <a class="brand" href="#/overview">
+    <svg viewBox="0 0 28 28" aria-hidden="true" class="logo"><rect x="3" y="15" width="10" height="9" rx="1.5" class="l1"/><rect x="15" y="15" width="10" height="9" rx="1.5" class="l2"/><rect x="9" y="4" width="10" height="9" rx="1.5" class="l3"/></svg>
+    <span class="bn">Quarry</span><span class="bs">Governed SQL Agent</span>
+  </a>
+  <span class="sim" id="simChip" tabindex="0" data-tip="Simulated agent">Simulated agent · no AI model · runs in your browser</span>
+  <div class="tsp"></div>
+  <div class="org" data-tip="Workspace">Corvane Industries <span>· identity warehouse</span></div>
+  <label class="psel" data-tip="Asking as">
+    <span class="pl">Asking as</span>
+    <select id="persona" aria-label="Asking as (role)"></select>
+  </label>
+</header>
+<div class="layout">
+  <nav class="side" aria-label="Main">
+    <ul id="nav"></ul>
+    <div class="side-ft" id="engineState" data-tip="Engine status"><span class="dot"></span><span class="t">Starting engine…</span></div>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="tipstore" aria-hidden="true"></div>
+<div id="gtip" hidden aria-hidden="true"></div>
+<script src="app.js"></script>
+</body>
+</html>

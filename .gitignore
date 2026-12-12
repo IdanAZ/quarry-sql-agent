@@ -1,0 +1,4 @@
+node_modules/
+.venv/
+gen/dump.json
+test/shots/

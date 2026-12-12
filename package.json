@@ -1,0 +1,1 @@
+{ "name": "quarry-sql-agent", "version": "1.0.0", "private": true, "description": "Quarry: governed SQL agent demo (simulated agent, DuckDB-WASM, synthetic data)", "license": "MIT", "devDependencies": { "axe-core": "^4.10.0", "puppeteer-core": "^24.0.0" } }

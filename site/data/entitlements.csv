@@ -1,0 +1,44 @@
+ent_id,system,ent_name,sensitivity,owner_emp_id,owning_department
+ENT-101,SSO Directory,Employee: Standard,low,E1869,IT
+ENT-102,SSO Directory,Directory: Helpdesk Reset,medium,E1888,IT
+ENT-103,SSO Directory,Directory: Global Admin,critical,E1870,IT
+ENT-104,SSO Directory,Directory: Group Manager,high,E1870,IT
+ENT-105,ERP Finance,Ledger: Read,medium,E1725,Finance
+ENT-106,ERP Finance,Ledger: Post Journal,high,E1725,Finance
+ENT-107,ERP Finance,Payments: Create Vendor,high,E1748,Finance
+ENT-108,ERP Finance,Payments: Approve Payment,critical,E1748,Finance
+ENT-109,ERP Finance,Payments: Release Batch,critical,E1725,Finance
+ENT-110,ERP Finance,ERP: Admin,critical,E1726,Finance
+ENT-111,CRM,Accounts: Read,low,E1596,Sales
+ENT-112,CRM,Accounts: Edit,medium,E1689,Sales
+ENT-113,CRM,Opportunities: Manage,medium,E1585,Sales
+ENT-114,CRM,Data: Bulk Export,high,E1689,Sales
+ENT-115,CRM,CRM: Admin,critical,E1688,Sales
+ENT-116,Code Repository,Repos: Read,low,E1047,Engineering
+ENT-117,Code Repository,Repos: Write,medium,E1107,Engineering
+ENT-118,Code Repository,Repos: Maintain,high,E1107,Engineering
+ENT-119,Code Repository,Org: Owner,critical,E1201,Engineering
+ENT-120,Cloud Console,Cloud: Viewer,medium,E1888,IT
+ENT-121,Cloud Console,Cloud: Developer,high,E1869,IT
+ENT-122,Cloud Console,Cloud: Billing Admin,high,E1869,IT
+ENT-123,Cloud Console,Cloud: Org Admin,critical,E1909,IT
+ENT-124,Cloud Console,Prod: Break-glass,critical,E1881,IT
+ENT-125,Data Warehouse,Warehouse: Analyst,medium,E1938,Data & Analytics
+ENT-126,Data Warehouse,Warehouse: PII Reader,high,E1918,Data & Analytics
+ENT-127,Data Warehouse,Warehouse: Engineer,high,E1940,Data & Analytics
+ENT-128,Data Warehouse,Warehouse: Admin,critical,E1925,Data & Analytics
+ENT-129,HRIS,Profile: Self Service,low,E1981,HR
+ENT-130,HRIS,Workers: Read,high,E1995,HR
+ENT-131,HRIS,Workers: Edit,high,E1985,HR
+ENT-132,HRIS,Compensation: Read,critical,E2003,HR
+ENT-133,HRIS,HRIS: Admin,critical,E1971,HR
+ENT-134,Ticketing,Tickets: Requester,low,E1877,IT
+ENT-135,Ticketing,Tickets: Agent,medium,E1888,IT
+ENT-136,Ticketing,Tickets: Admin,high,E1877,IT
+ENT-137,Payroll,Payroll: Viewer,high,E1725,Finance
+ENT-138,Payroll,Payroll: Processor,critical,E1748,Finance
+ENT-139,Payroll,Payroll: Admin,critical,E1732,Finance
+ENT-140,File Share,Share: Department,low,E1909,IT
+ENT-141,File Share,Share: Finance Restricted,high,E1888,IT
+ENT-142,File Share,Share: Legal Hold,high,E1881,IT
+ENT-143,File Share,Share: Admin,critical,E1860,IT

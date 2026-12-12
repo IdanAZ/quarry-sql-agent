@@ -1,0 +1,1036 @@
+emp_id,full_name,email,national_id,date_of_birth,department,job_title,location,manager_id,hire_date,termination_date,status,salary_usd,cost_center
+E1001,Gal Nagy,gal.nagy@corvane.example,947275590,2001-08-14,Engineering,QA Engineer,Remote,E1092,2022-05-30,,active,147500,CC-100
+E1002,Bea Barak,bea.barak@corvane.example,955667696,1986-01-04,Engineering,Software Engineer,New York,E1238,2024-12-09,,active,165500,CC-100
+E1003,Zoe Amar,zoe.amar@corvane.example,959234360,1985-12-06,Engineering,Senior Software Engineer,Tel Aviv,E1061,2023-08-28,,active,127000,CC-100
+E1004,Ella Eriksen,ella.eriksen@corvane.example,995064532,1974-12-06,Engineering,QA Engineer,New York,E1013,2026-04-03,,active,154500,CC-100
+E1005,Paula Quint,paula.quint@corvane.example,985552033,1975-05-26,Engineering,Software Engineer,Berlin,E1238,2019-01-19,,active,149500,CC-100
+E1006,Marco Yamada,marco.yamada@corvane.example,952893329,1989-01-28,Engineering,Senior Software Engineer,New York,E1107,2020-04-05,,active,167500,CC-100
+E1007,Talia Zur,talia.zur@corvane.example,995853793,1993-12-09,Engineering,Software Engineer,Tel Aviv,E1135,2018-08-10,,active,166000,CC-100
+E1008,Felix Haddad,felix.haddad@corvane.example,943959833,1984-11-15,Engineering,Software Engineer,New York,E1201,2026-08-01,,active,148000,CC-100
+E1009,Lucia Okafor,lucia.okafor@corvane.example,982067027,1993-11-19,Engineering,Software Engineer,New York,E1201,2020-02-17,,active,171000,CC-100
+E1010,Alma Haddad,alma.haddad@corvane.example,945960169,1989-12-06,Engineering,Software Engineer,Berlin,E1243,2020-11-16,,active,136500,CC-100
+E1011,Noa Brandt,noa.brandt@corvane.example,972499511,1979-03-23,Engineering,Site Reliability Engineer,Tel Aviv,E1043,2018-09-18,,active,142000,CC-100
+E1012,Elias Mizrahi,elias.mizrahi@corvane.example,906163787,1991-04-08,Engineering,Staff Engineer,Remote,E1047,2021-06-20,,active,161000,CC-100
+E1013,Adam Farah,adam.farah@corvane.example,970318960,1995-11-24,Engineering,Engineering Manager,London,E1061,2018-08-25,,active,161000,CC-100
+E1014,Dina Sato,dina.sato@corvane.example,996253647,1980-08-20,Engineering,Software Engineer,Remote,E1135,2026-03-11,,active,152000,CC-100
+E1015,Hugo Zur,hugo.zur@corvane.example,934155904,1995-11-21,Engineering,Software Engineer,London,E1238,2021-08-01,,active,110500,CC-100
+E1016,Hana Zur,hana.zur@corvane.example,997098686,1983-04-13,Engineering,Software Engineer,Tel Aviv,E1238,2020-04-16,,active,157000,CC-100
+E1017,Noa Mendes,noa.mendes@corvane.example,958683500,1970-03-10,Engineering,Senior Software Engineer,Tel Aviv,E1202,2026-08-30,,active,144500,CC-100
+E1018,Uma Ilan,uma.ilan@corvane.example,901797084,1970-05-25,Engineering,QA Engineer,Remote,E1202,2023-05-23,,active,125000,CC-100
+E1019,Erik Amar,erik.amar@corvane.example,926608373,1993-03-18,Engineering,Software Engineer,New York,E1250,2022-01-18,,active,122000,CC-100
+E1020,Lucia Rahav,lucia.rahav@corvane.example,962839734,1988-04-12,Engineering,Software Engineer,Berlin,E1201,2018-12-01,2026-11-13,leaver,186500,CC-100
+E1021,Ethan Stern,ethan.stern@corvane.example,992502849,1973-02-21,Engineering,QA Engineer,Tel Aviv,E1146,2020-10-02,,active,179500,CC-100
+E1022,Theo Vidal,theo.vidal@corvane.example,936776293,1975-05-20,Engineering,Site Reliability Engineer,Tel Aviv,E1250,2022-12-26,,active,136500,CC-100
+E1023,Noah Tal,noah.tal@corvane.example,978566206,2000-08-04,Engineering,Senior Software Engineer,Tel Aviv,E1146,2021-03-28,,active,180500,CC-100
+E1024,Mira Ilan,mira.ilan@corvane.example,977948579,1999-08-04,Engineering,Software Engineer,London,E1133,2020-11-19,,active,175000,CC-100
+E1025,Jordan Weiss,jordan.weiss@corvane.example,932574536,1970-08-05,Engineering,Senior Software Engineer,Tel Aviv,E1238,2025-02-18,,active,182500,CC-100
+E1026,Daniel Gold,daniel.gold@corvane.example,917542391,1963-07-23,Engineering,Software Engineer,New York,E1250,2019-01-05,,active,138000,CC-100
+E1027,Ella Ilan,ella.ilan@corvane.example,998105795,1971-12-14,Engineering,Engineering Manager,London,E1238,2019-11-09,,active,173500,CC-100
+E1028,Ivy Barak,ivy.barak@corvane.example,965406176,1986-06-23,Engineering,QA Engineer,New York,E1146,2024-02-01,,active,122500,CC-100
+E1029,Julia Weiss,julia.weiss@corvane.example,929475614,2001-05-25,Engineering,Software Engineer,Tel Aviv,E1238,2025-07-27,2026-02-03,leaver,187500,CC-100
+E1030,Ruth Barak,ruth.barak@corvane.example,914864897,1997-06-18,Engineering,Software Engineer,New York,E1027,2026-04-11,,active,159500,CC-100
+E1031,Liam Mendes,liam.mendes@corvane.example,915653471,1970-05-16,Engineering,Software Engineer,New York,E1092,2020-04-03,,active,95000,CC-100
+E1032,Tariq Sato,tariq.sato@corvane.example,947127296,1981-06-18,Engineering,Site Reliability Engineer,New York,E1027,2019-01-31,,active,119500,CC-100
+E1033,Lior Gonen,lior.gonen@corvane.example,953784766,1966-11-14,Engineering,Software Engineer,Berlin,E1133,2024-02-02,,active,154500,CC-100
+E1034,Hana Quint,hana.quint@corvane.example,969358654,1990-12-09,Engineering,Senior Software Engineer,Remote,E1107,2022-01-27,,active,120000,CC-100
+E1035,Avery Peretz,avery.peretz@corvane.example,975805029,1964-10-23,Engineering,QA Engineer,London,E1061,2020-07-11,,active,141000,CC-100
+E1036,Daniel Katz,daniel.katz@corvane.example,990489197,1978-06-20,Engineering,Software Engineer,London,E1202,2020-05-29,,active,130000,CC-100
+E1037,Ivy Jansen,ivy.jansen@corvane.example,973089550,1999-03-12,Engineering,Senior Software Engineer,Berlin,E1202,2019-03-01,,active,140500,CC-100
+E1038,Quinn Eriksen,quinn.eriksen@corvane.example,910848589,1991-11-04,Engineering,Software Engineer,Tel Aviv,E1061,2024-06-16,,active,164000,CC-100
+E1039,Nina Carmi,nina.carmi@corvane.example,980327498,1987-04-26,Engineering,Software Engineer,Tel Aviv,E1027,2020-09-29,,active,101000,CC-100
+E1040,Oren Wolff,oren.wolff@corvane.example,985056282,1989-06-18,Engineering,Senior Software Engineer,Remote,E1135,2021-08-31,,active,160000,CC-100
+E1041,Elias Okafor,elias.okafor@corvane.example,994954949,1963-12-21,Engineering,Software Engineer,New York,E1061,2020-01-31,,active,178500,CC-100
+E1042,Ines Barak,ines.barak@corvane.example,931932412,1974-05-26,Engineering,Software Engineer,New York,E1043,2023-07-14,,active,107000,CC-100
+E1043,Marco Duarte,marco.duarte@corvane.example,995211869,1982-11-23,Engineering,Engineering Manager,Tel Aviv,E1243,2022-02-07,,active,150500,CC-100
+E1044,Wes Tal,wes.tal@corvane.example,962805081,1965-02-07,Engineering,Staff Engineer,London,E1238,2020-02-23,,active,185500,CC-100
+E1045,Kai Stern,kai.stern@corvane.example,955787734,1968-03-25,Engineering,Software Engineer,London,E1250,2020-06-09,,active,149000,CC-100
+E1046,Omar Ito,omar.ito@corvane.example,948364971,1965-06-14,Engineering,Software Engineer,Remote,E1201,2021-10-01,,active,145500,CC-100
+E1047,Jonas Gonen,jonas.gonen@corvane.example,911479574,1999-05-24,Engineering,Engineering Manager,Tel Aviv,E1146,2021-02-16,,active,142500,CC-100
+E1048,Hana Levin,hana.levin@corvane.example,964947204,1978-03-05,Engineering,QA Engineer,Tel Aviv,E1027,2022-03-10,,active,180000,CC-100
+E1049,Lena Rosen,lena.rosen@corvane.example,935455881,1982-01-04,Engineering,QA Engineer,New York,E1027,2024-11-03,,active,139000,CC-100
+E1050,Zoe Wolff,zoe.wolff@corvane.example,942550831,1993-09-11,Engineering,QA Engineer,Berlin,E1135,2025-04-27,,active,97500,CC-100
+E1051,Quinn Rosen,quinn.rosen@corvane.example,966269334,1992-10-24,Engineering,Staff Engineer,New York,E1238,2018-06-06,,active,140500,CC-100
+E1052,Theo Cohen,theo.cohen@corvane.example,957841042,1965-01-10,Engineering,QA Engineer,New York,E1135,2026-08-21,,active,130500,CC-100
+E1053,Erik Sato,erik.sato@corvane.example,949450100,1970-01-10,Engineering,QA Engineer,Tel Aviv,E1043,2019-10-10,2026-11-06,leaver,153500,CC-100
+E1054,Lior Torres,lior.torres@corvane.example,927368746,1996-10-01,Engineering,Site Reliability Engineer,Tel Aviv,E1013,2026-03-28,,active,104000,CC-100
+E1055,Uma Gonen,uma.gonen@corvane.example,965799984,1996-03-18,Engineering,Site Reliability Engineer,New York,E1107,2025-02-19,,active,111000,CC-100
+E1056,Ella Katz,ella.katz@corvane.example,994173532,1979-03-24,Engineering,Software Engineer,New York,E1135,2024-03-13,2026-01-24,leaver,127000,CC-100
+E1057,Wes Brandt,wes.brandt@corvane.example,921587911,1978-03-26,Engineering,Site Reliability Engineer,London,E1107,2025-04-28,,active,133500,CC-100
+E1058,Ines Mizrahi,ines.mizrahi@corvane.example,999392954,1998-07-03,Engineering,Software Engineer,Tel Aviv,E1013,2026-09-26,,active,185500,CC-100
+E1059,Elias Amar,elias.amar@corvane.example,992215236,1972-08-01,Engineering,Senior Software Engineer,Remote,E1135,2021-04-17,,active,111500,CC-100
+E1060,Ines Kessler,ines.kessler@corvane.example,980384911,1999-10-15,Engineering,Software Engineer,Tel Aviv,E1250,2020-12-02,,active,168500,CC-100
+E1061,Ruth Vidal,ruth.vidal@corvane.example,921396404,1966-05-14,Engineering,Engineering Manager,Tel Aviv,E1250,2025-02-17,,active,96500,CC-100
+E1062,Clara Duarte,clara.duarte@corvane.example,923379861,1983-01-23,Engineering,Software Engineer,Tel Aviv,E1250,2024-05-24,,active,127000,CC-100
+E1063,Ravi Haddad,ravi.haddad@corvane.example,945695872,1994-07-23,Engineering,Site Reliability Engineer,Tel Aviv,E1043,2026-11-09,,active,100500,CC-100
+E1064,Nina Kessler,nina.kessler@corvane.example,903670974,2000-03-09,Engineering,Software Engineer,Remote,E1013,2021-01-18,,active,184500,CC-100
+E1065,Leo Ito,leo.ito@corvane.example,929035681,1962-07-01,Engineering,Senior Software Engineer,Remote,E1013,2023-12-18,,active,145000,CC-100
+E1066,Jordan Mendes,jordan.mendes@corvane.example,915104749,2002-03-11,Engineering,Senior Software Engineer,New York,E1092,2019-11-10,,on_leave,153000,CC-100
+E1067,Ari Oz,ari.oz@corvane.example,934973686,1989-02-23,Engineering,Software Engineer,New York,E1238,2025-07-11,,active,163000,CC-100
+E1068,Quinn Gold,quinn.gold@corvane.example,966787814,1995-06-08,Engineering,QA Engineer,Remote,E1201,2026-09-10,,active,118000,CC-100
+E1069,Gal Rahav,gal.rahav@corvane.example,919104059,1982-01-04,Engineering,QA Engineer,London,E1250,2023-02-24,,active,173500,CC-100
+E1070,Quinn Wolff,quinn.wolff@corvane.example,960281079,1999-01-09,Engineering,Software Engineer,Remote,E1201,2026-05-12,,active,170000,CC-100
+E1071,Uma Kessler,uma.kessler@corvane.example,907027791,1984-04-21,Engineering,Software Engineer,Berlin,E1201,2020-03-15,,active,188000,CC-100
+E1072,Mira Torres,mira.torres@corvane.example,963224084,1967-12-13,Engineering,QA Engineer,Remote,E1061,2018-09-10,,active,172500,CC-100
+E1073,Vera Mendes,vera.mendes@corvane.example,918833997,1981-03-24,Engineering,Site Reliability Engineer,London,E1043,2020-09-25,,active,173500,CC-100
+E1074,Marco Levin,marco.levin@corvane.example,957086093,1990-04-10,Engineering,Site Reliability Engineer,Tel Aviv,E1135,2024-05-04,,active,155000,CC-100
+E1075,Alma Holm,alma.holm@corvane.example,948613997,1974-11-14,Engineering,Software Engineer,Tel Aviv,E1201,2026-06-09,,active,98500,CC-100
+E1076,Alma Peretz,alma.peretz@corvane.example,991321779,2000-02-27,Engineering,Senior Software Engineer,Berlin,E1107,2018-09-01,,active,156000,CC-100
+E1077,Jonas Farah,jonas.farah@corvane.example,985534841,1987-08-11,Engineering,Software Engineer,New York,E1243,2026-02-15,2026-03-17,leaver,117000,CC-100
+E1078,Uma Yamada,uma.yamada@corvane.example,925124109,1972-09-19,Engineering,Software Engineer,Tel Aviv,E1047,2024-03-26,,active,100500,CC-100
+E1079,Ethan Sato,ethan.sato@corvane.example,997996103,1990-05-05,Engineering,Senior Software Engineer,Tel Aviv,E1043,2025-06-11,,active,141500,CC-100
+E1080,Ruth Weiss,ruth.weiss@corvane.example,914861075,1983-09-25,Engineering,QA Engineer,Tel Aviv,E1238,2019-08-22,,active,108000,CC-100
+E1081,Tom Kessler,tom.kessler@corvane.example,979913571,1975-04-14,Engineering,QA Engineer,Tel Aviv,E1092,2019-04-12,,active,160500,CC-100
+E1082,Samuel Rosen,samuel.rosen@corvane.example,946559069,2000-04-26,Engineering,Software Engineer,New York,E1238,2021-06-24,2025-11-15,leaver,159500,CC-100
+E1083,Samuel Farah,samuel.farah@corvane.example,955170394,1974-02-27,Engineering,QA Engineer,Tel Aviv,E1202,2023-09-01,,active,148000,CC-100
+E1084,Theo Gold,theo.gold@corvane.example,926667213,1979-07-03,Engineering,Software Engineer,Tel Aviv,E1027,2022-09-08,,active,109000,CC-100
+E1085,Jordan Elkin,jordan.elkin@corvane.example,913072286,1986-06-22,Engineering,Software Engineer,Berlin,E1061,2018-10-24,,active,147500,CC-100
+E1086,Keren Weiss,keren.weiss@corvane.example,971361746,1981-12-04,Engineering,Senior Software Engineer,Tel Aviv,E1250,2022-12-26,,active,102500,CC-100
+E1087,Paula Sato,paula.sato@corvane.example,988936282,1966-04-20,Engineering,Senior Software Engineer,New York,E1107,2023-07-17,,active,181000,CC-100
+E1088,Lena Quint,lena.quint@corvane.example,949612543,1989-05-28,Engineering,Software Engineer,Tel Aviv,E1146,2024-09-14,,active,156000,CC-100
+E1089,Vera Okafor,vera.okafor@corvane.example,915372825,1995-02-28,Engineering,Staff Engineer,London,E1027,2022-12-05,,active,103500,CC-100
+E1090,Jakob Nagy,jakob.nagy@corvane.example,970581476,1985-12-02,Engineering,Software Engineer,Berlin,E1047,2018-07-31,,active,164000,CC-100
+E1091,Hugo Mendes,hugo.mendes@corvane.example,967432113,2000-05-26,Engineering,Site Reliability Engineer,London,E1107,2024-09-20,,active,162000,CC-100
+E1092,Ruth Farah,ruth.farah@corvane.example,990538167,1976-05-03,Engineering,Engineering Manager,Tel Aviv,E1047,2022-10-25,,active,110000,CC-100
+E1093,Nina Sato,nina.sato@corvane.example,940542996,1972-06-21,Engineering,Software Engineer,London,E1013,2025-04-21,,active,113500,CC-100
+E1094,Quinn Nagy,quinn.nagy@corvane.example,993391184,1990-09-04,Engineering,Software Engineer,London,E1061,2025-04-11,,active,116000,CC-100
+E1095,Rina Wolff,rina.wolff@corvane.example,991265299,1985-11-15,Engineering,Software Engineer,Tel Aviv,E1061,2020-02-23,2026-07-11,leaver,106000,CC-100
+E1096,Rina Nagy,rina.nagy@corvane.example,989364039,1994-09-01,Engineering,Software Engineer,Remote,E1092,2025-03-21,,active,189500,CC-100
+E1097,Erik Adler,erik.adler@corvane.example,937331742,1979-10-28,Engineering,Senior Software Engineer,Remote,E1043,2019-06-24,,active,189000,CC-100
+E1098,Amir Vance,amir.vance@corvane.example,921326492,1967-12-10,Engineering,Software Engineer,London,E1133,2018-07-17,,active,102500,CC-100
+E1099,Owen Levin,owen.levin@corvane.example,928230127,2001-02-12,Engineering,Software Engineer,New York,E1133,2022-07-29,,active,163500,CC-100
+E1100,Uma Cohen,uma.cohen@corvane.example,923616064,1973-12-19,Engineering,Software Engineer,New York,E1013,2025-11-19,,active,179000,CC-100
+E1101,Rina Okafor,rina.okafor@corvane.example,918180316,1965-01-07,Engineering,QA Engineer,London,E1107,2026-01-19,,active,136000,CC-100
+E1102,Tariq Gold,tariq.gold@corvane.example,977826635,1970-01-09,Engineering,Staff Engineer,New York,E1061,2025-05-06,,active,147500,CC-100
+E1103,Oren Farah,oren.farah@corvane.example,994695534,1981-10-08,Engineering,Software Engineer,Tel Aviv,E1250,2021-01-11,,active,157500,CC-100
+E1104,Adam Kessler,adam.kessler@corvane.example,967570912,1972-12-11,Engineering,Site Reliability Engineer,Tel Aviv,E1146,2019-01-06,,active,135000,CC-100
+E1105,Vera Zur,vera.zur@corvane.example,971175849,1992-02-20,Engineering,Senior Software Engineer,Tel Aviv,E1202,2020-08-31,,active,147500,CC-100
+E1106,Ruth Gold,ruth.gold@corvane.example,972679492,2002-06-14,Engineering,Senior Software Engineer,Tel Aviv,E1061,2024-02-25,,active,174500,CC-100
+E1107,Oren Zur,oren.zur@corvane.example,938820941,2000-03-05,Engineering,Engineering Manager,Berlin,E1027,2018-11-16,,active,145000,CC-100
+E1108,Liam Pinto,liam.pinto@corvane.example,944246354,1998-09-16,Engineering,Site Reliability Engineer,London,E1238,2020-07-26,,active,105000,CC-100
+E1109,Priya Sato,priya.sato@corvane.example,963427422,1970-04-14,Engineering,Software Engineer,New York,E1027,2019-10-23,,active,124000,CC-100
+E1110,Mira Vance,mira.vance@corvane.example,981277064,1997-07-19,Engineering,QA Engineer,Remote,E1133,2020-08-11,,active,171000,CC-100
+E1111,Jordan Jansen,jordan.jansen@corvane.example,973137623,1972-10-07,Engineering,Software Engineer,London,E1201,2021-01-27,,active,157000,CC-100
+E1112,Ines Nagy,ines.nagy@corvane.example,908703762,1979-01-18,Engineering,QA Engineer,London,E1202,2024-02-11,,active,114500,CC-100
+E1113,Ari Carmi,ari.carmi@corvane.example,982455248,1996-03-24,Engineering,Site Reliability Engineer,Remote,E1107,2019-12-14,2026-11-04,leaver,123500,CC-100
+E1114,Liam Peretz,liam.peretz@corvane.example,950301564,1966-03-17,Engineering,Senior Software Engineer,New York,E1043,2024-07-19,,active,153000,CC-100
+E1115,Oren Navarro,oren.navarro@corvane.example,908385362,1968-12-28,Engineering,Senior Software Engineer,Tel Aviv,E1250,2021-10-31,,active,161000,CC-100
+E1116,Wes Duarte,wes.duarte@corvane.example,926165572,1966-03-07,Engineering,Software Engineer,Remote,E1201,2023-06-27,,active,96500,CC-100
+E1117,Hana Okafor,hana.okafor@corvane.example,944770056,1976-04-25,Engineering,Software Engineer,Tel Aviv,E1043,2022-02-21,,active,152500,CC-100
+E1118,Amir Haddad,amir.haddad@corvane.example,986324788,1985-08-28,Engineering,Staff Engineer,New York,E1061,2023-08-29,,active,112000,CC-100
+E1119,Amir Jansen,amir.jansen@corvane.example,902271170,1998-08-19,Engineering,Software Engineer,London,E1243,2019-07-02,,active,100500,CC-100
+E1120,Yara Navarro,yara.navarro@corvane.example,999172877,1986-05-08,Engineering,Site Reliability Engineer,New York,E1238,2025-07-11,,active,185500,CC-100
+E1121,Felix Eriksen,felix.eriksen@corvane.example,970746343,1989-04-03,Engineering,Site Reliability Engineer,Berlin,E1135,2024-05-03,,active,100500,CC-100
+E1122,Alma Ullman,alma.ullman@corvane.example,931837694,1991-12-07,Engineering,QA Engineer,Remote,E1243,2025-08-06,,active,143500,CC-100
+E1123,Sofia Haddad,sofia.haddad@corvane.example,951460112,1988-03-02,Engineering,Senior Software Engineer,New York,E1133,2021-07-16,,active,173000,CC-100
+E1124,Quinn Stern,quinn.stern@corvane.example,936804954,2002-09-14,Engineering,QA Engineer,London,E1027,2026-02-01,,active,134000,CC-100
+E1125,Samuel Ilan,samuel.ilan@corvane.example,977423672,1997-11-22,Engineering,Site Reliability Engineer,New York,E1092,2018-05-19,,active,121500,CC-100
+E1126,Owen Carmi,owen.carmi@corvane.example,988867354,1980-07-19,Engineering,Software Engineer,London,E1061,2018-12-03,2026-06-22,leaver,121500,CC-100
+E1127,Quinn Yamada,quinn.yamada@corvane.example,933552770,1970-03-11,Engineering,Software Engineer,London,E1047,2020-11-30,,active,177500,CC-100
+E1128,Keren Katz,keren.katz@corvane.example,973002785,1987-09-09,Engineering,Software Engineer,London,E1013,2018-05-11,,active,121500,CC-100
+E1129,Nina Amar,nina.amar@corvane.example,998363949,1993-03-03,Engineering,Software Engineer,Tel Aviv,E1146,2024-05-10,,active,180000,CC-100
+E1130,Sofia Okafor,sofia.okafor@corvane.example,926552431,1993-05-07,Engineering,Software Engineer,London,E1092,2022-02-02,,active,154000,CC-100
+E1131,Caleb Quint,caleb.quint@corvane.example,958387292,1990-07-22,Engineering,Software Engineer,Tel Aviv,E1202,2021-01-26,,active,128500,CC-100
+E1132,Ravi Gold,ravi.gold@corvane.example,984999102,1978-06-09,Engineering,Software Engineer,Remote,E1243,2024-11-07,,active,131000,CC-100
+E1133,Leo Peretz,leo.peretz@corvane.example,956146781,1987-07-15,Engineering,Engineering Manager,New York,E1238,2019-01-30,,active,203000,CC-100
+E1134,Felix Rahav,felix.rahav@corvane.example,919867234,1995-10-03,Engineering,Site Reliability Engineer,Tel Aviv,E1027,2025-11-24,,active,169500,CC-100
+E1135,Clara Ilan,clara.ilan@corvane.example,914217690,2002-08-16,Engineering,Engineering Manager,Berlin,E1013,2025-11-19,,active,192500,CC-100
+E1136,Oren Farah,oren.farah3@corvane.example,956107429,1970-04-12,Engineering,Site Reliability Engineer,Tel Aviv,E1043,2018-06-07,,active,140000,CC-100
+E1137,Zoe Tal,zoe.tal@corvane.example,904036381,1985-03-12,Engineering,QA Engineer,London,E1243,2024-06-13,,active,140500,CC-100
+E1138,Dina Levin,dina.levin@corvane.example,917426884,1975-03-26,Engineering,Software Engineer,New York,E1047,2021-01-12,,active,99500,CC-100
+E1139,Rina Elkin,rina.elkin@corvane.example,978722965,1981-05-21,Engineering,Senior Software Engineer,London,E1238,2022-04-10,,active,129500,CC-100
+E1140,Julia Mizrahi,julia.mizrahi@corvane.example,908498504,2002-06-10,Engineering,Site Reliability Engineer,London,E1092,2018-11-20,,active,101000,CC-100
+E1141,Sofia Pinto,sofia.pinto@corvane.example,938786373,1962-11-27,Engineering,Site Reliability Engineer,London,E1238,2022-09-25,,active,108500,CC-100
+E1142,Hugo Yamada,hugo.yamada@corvane.example,959693888,2000-03-04,Engineering,Site Reliability Engineer,London,E1135,2025-06-27,,active,155000,CC-100
+E1143,Maya Navarro,maya.navarro@corvane.example,977935352,1993-02-10,Engineering,Software Engineer,Tel Aviv,E1061,2024-11-18,,active,160500,CC-100
+E1144,Elias Tal,elias.tal@corvane.example,915475073,1997-07-17,Engineering,QA Engineer,Tel Aviv,E1027,2018-10-22,,active,150500,CC-100
+E1145,Priya Mizrahi,priya.mizrahi@corvane.example,924277775,2002-12-22,Engineering,Senior Software Engineer,Tel Aviv,E1061,2026-01-08,,active,145000,CC-100
+E1146,Priya Dahan,priya.dahan@corvane.example,917427395,1973-01-24,Engineering,Engineering Manager,Tel Aviv,E1027,2023-10-26,,active,160000,CC-100
+E1147,Omar Torres,omar.torres@corvane.example,993306398,1996-01-10,Engineering,Software Engineer,Tel Aviv,E1135,2022-10-22,,active,146000,CC-100
+E1148,Ivy Haddad,ivy.haddad@corvane.example,928718246,1991-11-16,Engineering,Site Reliability Engineer,Tel Aviv,E1202,2025-06-17,,active,158500,CC-100
+E1149,Rina Katz,rina.katz@corvane.example,905774170,1987-12-15,Engineering,Software Engineer,Tel Aviv,E1146,2023-06-13,,active,171000,CC-100
+E1150,Amir Brandt,amir.brandt@corvane.example,985553098,1999-04-01,Engineering,Software Engineer,Remote,E1043,2025-01-20,,active,143000,CC-100
+E1151,Vera Duarte,vera.duarte@corvane.example,908930464,2001-12-11,Engineering,Senior Software Engineer,Tel Aviv,E1013,2026-10-01,2026-10-31,leaver,103500,CC-100
+E1152,Paula Fischer,paula.fischer@corvane.example,984347187,1998-07-27,Engineering,Software Engineer,Tel Aviv,E1043,2026-07-27,,active,133500,CC-100
+E1153,Shira Eriksen,shira.eriksen@corvane.example,928595057,1996-11-11,Engineering,Staff Engineer,Tel Aviv,E1201,2024-06-18,,active,142500,CC-100
+E1154,Clara Vidal,clara.vidal@corvane.example,947437349,1990-06-27,Engineering,Senior Software Engineer,London,E1146,2020-03-02,,active,132000,CC-100
+E1155,Tom Katz,tom.katz@corvane.example,902733419,1973-08-08,Engineering,Software Engineer,Tel Aviv,E1043,2021-06-18,2026-10-07,leaver,166000,CC-100
+E1156,Jakob Gonen,jakob.gonen@corvane.example,962774832,1988-09-13,Engineering,Software Engineer,Tel Aviv,E1135,2019-02-10,,active,170500,CC-100
+E1157,Ivy Brandt,ivy.brandt@corvane.example,903517829,1972-12-05,Engineering,Site Reliability Engineer,New York,E1043,2022-12-07,,active,158500,CC-100
+E1158,Avery Oz,avery.oz@corvane.example,932256753,1985-04-02,Engineering,QA Engineer,Remote,E1061,2024-12-01,,active,183000,CC-100
+E1159,Lior Ullman,lior.ullman@corvane.example,903465730,1975-09-01,Engineering,QA Engineer,Remote,E1047,2021-11-07,,active,160000,CC-100
+E1160,Maya Adler,maya.adler@corvane.example,986089753,1996-12-01,Engineering,Software Engineer,New York,E1092,2021-05-23,,active,137000,CC-100
+E1161,Samuel Rosen,samuel.rosen2@corvane.example,979091022,1981-12-18,Engineering,QA Engineer,New York,E1013,2026-02-11,,active,144000,CC-100
+E1162,Noah Gonen,noah.gonen@corvane.example,995816758,1970-08-18,Engineering,Software Engineer,London,E1201,2021-01-10,,active,167500,CC-100
+E1163,Ethan Carmi,ethan.carmi@corvane.example,934230897,1967-01-27,Engineering,Senior Software Engineer,Tel Aviv,E1047,2020-11-05,,active,103500,CC-100
+E1164,Hana Dahan,hana.dahan@corvane.example,909527541,1999-06-14,Engineering,Site Reliability Engineer,Tel Aviv,E1043,2019-01-23,,active,171000,CC-100
+E1165,Wes Farah,wes.farah@corvane.example,907888408,1975-01-13,Engineering,Staff Engineer,Remote,E1243,2021-10-20,,active,103000,CC-100
+E1166,Zoe Navarro,zoe.navarro@corvane.example,989989488,1988-03-14,Engineering,QA Engineer,Tel Aviv,E1238,2021-09-05,2025-06-22,leaver,184500,CC-100
+E1167,Lena Navarro,lena.navarro@corvane.example,950997718,1997-09-08,Engineering,QA Engineer,New York,E1146,2024-10-11,,active,138500,CC-100
+E1168,Zoe Adler,zoe.adler@corvane.example,960633386,2002-02-26,Engineering,Software Engineer,Tel Aviv,E1243,2024-12-23,,active,180000,CC-100
+E1169,Elias Eriksen,elias.eriksen@corvane.example,939120598,1971-04-26,Engineering,Senior Software Engineer,New York,E1146,2019-10-31,,active,115500,CC-100
+E1170,Jonas Ito,jonas.ito@corvane.example,946246618,2000-12-18,Engineering,QA Engineer,Remote,E1047,2025-01-10,,active,114500,CC-100
+E1171,Daniel Ullman,daniel.ullman@corvane.example,971299383,1998-10-23,Engineering,Software Engineer,Remote,E1201,2024-05-15,,active,110500,CC-100
+E1172,Dina Haddad,dina.haddad@corvane.example,933617235,2002-12-16,Engineering,Staff Engineer,Berlin,E1238,2024-03-18,,active,189500,CC-100
+E1173,Alma Vance,alma.vance@corvane.example,945307551,2002-11-22,Engineering,Senior Software Engineer,London,E1250,2018-04-22,,active,188000,CC-100
+E1174,Vera Ilan,vera.ilan@corvane.example,990658379,2002-11-09,Engineering,Software Engineer,New York,E1243,2024-05-19,,active,188500,CC-100
+E1175,Gal Sato,gal.sato@corvane.example,941820243,1977-06-25,Engineering,Software Engineer,Tel Aviv,E1250,2019-04-25,2026-03-24,leaver,154000,CC-100
+E1176,Amir Pinto,amir.pinto@corvane.example,955210919,1965-02-01,Engineering,Senior Software Engineer,Tel Aviv,E1135,2026-03-03,2026-04-02,leaver,154500,CC-100
+E1177,Keren Okafor,keren.okafor@corvane.example,946403144,2001-11-04,Engineering,QA Engineer,Berlin,E1061,2025-10-07,,active,107500,CC-100
+E1178,Felix Gold,felix.gold@corvane.example,929272250,1994-11-28,Engineering,Software Engineer,New York,E1146,2024-12-16,,active,132500,CC-100
+E1179,Tariq Carmi,tariq.carmi@corvane.example,932620636,1971-05-28,Engineering,Software Engineer,London,E1202,2022-07-08,,active,181000,CC-100
+E1180,Adam Weiss,adam.weiss@corvane.example,969435080,1971-08-08,Engineering,Site Reliability Engineer,Tel Aviv,E1061,2020-06-25,,active,141500,CC-100
+E1181,Ruth Zur,ruth.zur@corvane.example,902509702,1970-10-13,Engineering,Software Engineer,Tel Aviv,E1250,2020-07-26,,active,157000,CC-100
+E1182,Owen Mizrahi,owen.mizrahi@corvane.example,934255860,1967-10-10,Engineering,QA Engineer,New York,E1202,2022-05-07,,active,167000,CC-100
+E1183,Amir Barak,amir.barak@corvane.example,935158246,1981-06-26,Engineering,QA Engineer,Remote,E1107,2019-07-19,,active,156500,CC-100
+E1184,Lucia Dahan,lucia.dahan@corvane.example,964258602,1977-04-06,Engineering,Software Engineer,Berlin,E1250,2019-08-28,,active,176500,CC-100
+E1185,Wes Sato,wes.sato@corvane.example,928080571,1974-09-05,Engineering,Senior Software Engineer,Tel Aviv,E1092,2019-02-26,,active,137500,CC-100
+E1186,Daniel Barak,daniel.barak@corvane.example,935458901,2002-08-23,Engineering,Software Engineer,New York,E1061,2026-04-12,,active,161000,CC-100
+E1187,Lena Nagy,lena.nagy@corvane.example,993303700,1967-09-27,Engineering,Senior Software Engineer,London,E1013,2021-01-25,,active,162500,CC-100
+E1188,Maya Rahav,maya.rahav@corvane.example,984991166,1973-05-20,Engineering,QA Engineer,Berlin,E1238,2020-07-16,,active,158500,CC-100
+E1189,Tariq Stern,tariq.stern@corvane.example,930299615,1988-05-02,Engineering,QA Engineer,Berlin,E1107,2018-10-02,2026-11-01,leaver,184500,CC-100
+E1190,Uma Mizrahi,uma.mizrahi@corvane.example,970983532,1975-11-11,Engineering,Software Engineer,London,E1243,2023-12-10,,active,121500,CC-100
+E1191,Elias Jansen,elias.jansen@corvane.example,909379273,1999-12-07,Engineering,Software Engineer,New York,E1238,2024-12-26,,on_leave,103000,CC-100
+E1192,Talia Eriksen,talia.eriksen@corvane.example,963289996,1980-02-16,Engineering,Senior Software Engineer,New York,E1043,2024-06-09,2025-12-27,leaver,186500,CC-100
+E1193,Jonas Duarte,jonas.duarte@corvane.example,939859211,1976-01-21,Engineering,Site Reliability Engineer,New York,E1135,2022-09-01,,active,97000,CC-100
+E1194,Noa Barak,noa.barak@corvane.example,962130936,1970-03-13,Engineering,Site Reliability Engineer,Tel Aviv,E1107,2021-02-21,,active,173500,CC-100
+E1195,Keren Rosen,keren.rosen@corvane.example,931231104,1990-12-16,Engineering,Site Reliability Engineer,Remote,E1043,2023-12-12,,active,143500,CC-100
+E1196,Hana Gold,hana.gold@corvane.example,970886784,1998-09-23,Engineering,QA Engineer,London,E1250,2019-09-02,,active,134500,CC-100
+E1197,Ines Torres,ines.torres@corvane.example,962059861,2001-03-26,Engineering,QA Engineer,Tel Aviv,E1201,2019-11-24,,active,111500,CC-100
+E1198,Jordan Levin,jordan.levin@corvane.example,935945972,1972-07-14,Engineering,Software Engineer,London,E1013,2022-10-23,,active,155000,CC-100
+E1199,Kai Yamada,kai.yamada@corvane.example,956813299,1998-02-14,Engineering,Senior Software Engineer,Remote,E1043,2023-07-23,,active,105500,CC-100
+E1200,Jonas Barak,jonas.barak@corvane.example,946254877,1974-12-02,Engineering,Site Reliability Engineer,New York,E1107,2020-07-06,,active,180500,CC-100
+E1201,Ines Adler,ines.adler@corvane.example,912845005,1999-06-04,Engineering,Engineering Manager,Berlin,E1061,2023-05-05,,active,156500,CC-100
+E1202,Clara Dahan,clara.dahan@corvane.example,972482251,1965-05-27,Engineering,Engineering Manager,London,E1146,2020-04-24,,active,163500,CC-100
+E1203,Keren Katz,keren.katz2@corvane.example,979565280,1999-09-06,Engineering,Software Engineer,New York,E1027,2024-10-05,,active,178000,CC-100
+E1204,Adam Torres,adam.torres@corvane.example,941803751,1963-12-15,Engineering,Senior Software Engineer,Berlin,E1092,2026-08-29,,active,148500,CC-100
+E1205,Tariq Quint,tariq.quint@corvane.example,946983020,1976-05-24,Engineering,QA Engineer,Tel Aviv,E1027,2023-11-09,,active,135500,CC-100
+E1206,Wes Cohen,wes.cohen@corvane.example,939497590,2002-06-25,Engineering,Staff Engineer,Berlin,E1146,2020-06-26,,active,200000,CC-100
+E1207,Julia Ito,julia.ito@corvane.example,973106255,1989-04-10,Engineering,Site Reliability Engineer,New York,E1135,2022-08-04,,active,123500,CC-100
+E1208,Ari Gonen,ari.gonen@corvane.example,917303760,1962-09-10,Engineering,Senior Software Engineer,Berlin,E1107,2022-04-03,,active,97500,CC-100
+E1209,Samuel Mizrahi,samuel.mizrahi@corvane.example,921451910,1979-09-19,Engineering,Software Engineer,Tel Aviv,E1133,2019-10-09,,active,160000,CC-100
+E1210,Alma Levin,alma.levin@corvane.example,928798453,1985-09-05,Engineering,Software Engineer,Remote,E1243,2022-11-19,,active,133500,CC-100
+E1211,Ari Wolff,ari.wolff@corvane.example,981645054,1979-05-03,Engineering,Senior Software Engineer,London,E1146,2026-01-02,,active,185500,CC-100
+E1212,Marco Navarro,marco.navarro@corvane.example,967112343,1974-11-23,Engineering,Staff Engineer,London,E1107,2026-07-26,,active,115500,CC-100
+E1213,Maya Okafor,maya.okafor@corvane.example,948348289,1969-07-10,Engineering,Software Engineer,Berlin,E1135,2020-07-15,,active,181000,CC-100
+E1214,Marco Sato,marco.sato@corvane.example,980971865,1991-05-22,Engineering,QA Engineer,London,E1238,2021-11-06,,active,161500,CC-100
+E1215,Wes Amar,wes.amar@corvane.example,987152345,1978-02-10,Engineering,Staff Engineer,New York,E1027,2018-04-08,,active,164000,CC-100
+E1216,Theo Pinto,theo.pinto@corvane.example,924002975,2001-11-16,Engineering,Staff Engineer,Tel Aviv,E1107,2022-06-19,,active,204000,CC-100
+E1217,Sofia Quint,sofia.quint@corvane.example,980301907,1974-11-15,Engineering,Senior Software Engineer,Berlin,E1146,2018-06-11,,active,153000,CC-100
+E1218,Ari Zur,ari.zur@corvane.example,903699387,1977-09-25,Engineering,Software Engineer,New York,E1133,2024-02-04,,active,131000,CC-100
+E1219,Elias Vidal,elias.vidal@corvane.example,960173128,1990-08-06,Engineering,Staff Engineer,Tel Aviv,E1133,2024-06-28,,active,95500,CC-100
+E1220,Ines Jansen,ines.jansen@corvane.example,906502349,1975-02-20,Engineering,QA Engineer,Tel Aviv,E1202,2021-07-05,,active,187000,CC-100
+E1221,Mira Farah,mira.farah@corvane.example,949183008,2000-09-03,Engineering,QA Engineer,Tel Aviv,E1146,2024-07-29,,active,148000,CC-100
+E1222,Nadia Wolff,nadia.wolff@corvane.example,950069559,1967-06-24,Engineering,Software Engineer,Tel Aviv,E1013,2026-05-20,,active,174500,CC-100
+E1223,Mira Duarte,mira.duarte@corvane.example,962018859,1965-01-27,Engineering,Senior Software Engineer,London,E1201,2026-06-19,,active,190000,CC-100
+E1224,Ella Barak,ella.barak@corvane.example,908180979,1965-03-14,Engineering,Software Engineer,Tel Aviv,E1107,2024-09-30,,active,142500,CC-100
+E1225,Yara Vance,yara.vance@corvane.example,926554494,1986-10-21,Engineering,Site Reliability Engineer,Berlin,E1250,2023-09-24,2026-10-01,leaver,154500,CC-100
+E1226,Wes Oz,wes.oz@corvane.example,935332155,1982-08-26,Engineering,Site Reliability Engineer,Remote,E1047,2020-07-11,,active,179500,CC-100
+E1227,Vera Ito,vera.ito@corvane.example,926913088,1981-02-04,Engineering,Senior Software Engineer,New York,E1250,2026-04-27,,active,142000,CC-100
+E1228,Oren Ullman,oren.ullman@corvane.example,965511785,1984-12-04,Engineering,Software Engineer,Berlin,E1250,2018-10-05,,active,173500,CC-100
+E1229,Paula Ilan,paula.ilan@corvane.example,939616728,1981-09-18,Engineering,Site Reliability Engineer,Tel Aviv,E1238,2021-03-04,,active,167000,CC-100
+E1230,Bea Kessler,bea.kessler@corvane.example,941913816,1973-11-07,Engineering,Senior Software Engineer,London,E1250,2021-11-01,,active,185500,CC-100
+E1231,Wes Gonen,wes.gonen@corvane.example,963236161,1977-07-15,Engineering,Site Reliability Engineer,Tel Aviv,E1250,2026-05-11,,active,105500,CC-100
+E1232,Tom Rosen,tom.rosen@corvane.example,917540650,1996-09-16,Engineering,Staff Engineer,Remote,E1047,2022-06-03,2026-02-05,leaver,120500,CC-100
+E1233,Keren Mizrahi,keren.mizrahi@corvane.example,921597555,1968-05-02,Engineering,Software Engineer,Tel Aviv,E1013,2023-01-20,,active,134500,CC-100
+E1234,Omar Rosen,omar.rosen@corvane.example,951984277,1986-04-07,Engineering,Senior Software Engineer,New York,E1047,2022-01-14,,active,117500,CC-100
+E1235,Marco Rosen,marco.rosen@corvane.example,927863720,1995-09-02,Engineering,Software Engineer,London,E1092,2026-08-05,,active,134000,CC-100
+E1236,Mira Stern,mira.stern@corvane.example,938596145,1971-03-06,Engineering,Senior Software Engineer,Remote,E1061,2019-10-23,,active,154500,CC-100
+E1237,Dina Navarro,dina.navarro@corvane.example,933599961,1991-03-04,Engineering,Senior Software Engineer,New York,E1146,2020-04-19,,active,183000,CC-100
+E1238,Wes Levin,wes.levin@corvane.example,941312761,1972-12-05,Engineering,Engineering Manager,New York,E1107,2026-04-23,,active,147500,CC-100
+E1239,Oren Peretz,oren.peretz@corvane.example,986678704,1964-04-08,Engineering,Software Engineer,Tel Aviv,E1047,2022-03-31,,active,151000,CC-100
+E1240,Dina Zur,dina.zur@corvane.example,946289915,1970-12-07,Engineering,Senior Software Engineer,Tel Aviv,E1013,2020-07-02,,active,107500,CC-100
+E1241,Marco Peretz,marco.peretz@corvane.example,993475995,1991-05-03,Engineering,QA Engineer,Berlin,E1027,2021-05-16,,active,151000,CC-100
+E1242,Omar Katz,omar.katz@corvane.example,982522922,1984-09-07,Engineering,Staff Engineer,Tel Aviv,E1107,2021-04-04,,active,101000,CC-100
+E1243,Liam Torres,liam.torres@corvane.example,939171914,1966-06-18,Engineering,Engineering Manager,Berlin,E1027,2021-07-30,,active,136000,CC-100
+E1244,Caleb Farah,caleb.farah@corvane.example,997425566,1981-10-16,Engineering,QA Engineer,Tel Aviv,E1133,2022-07-25,2026-10-03,leaver,170000,CC-100
+E1245,Omar Ilan,omar.ilan@corvane.example,905770939,1963-11-08,Engineering,Senior Software Engineer,Berlin,E1061,2019-04-14,,active,145000,CC-100
+E1246,Lior Amar,lior.amar@corvane.example,987942539,1979-08-06,Engineering,Software Engineer,Remote,E1061,2025-09-01,,active,159500,CC-100
+E1247,Amir Wolff,amir.wolff@corvane.example,989136551,1996-11-22,Engineering,QA Engineer,Tel Aviv,E1043,2024-11-08,,active,128000,CC-100
+E1248,Adam Ilan,adam.ilan@corvane.example,904913480,1979-10-16,Engineering,QA Engineer,Berlin,E1013,2025-09-29,,active,135000,CC-100
+E1249,Yara Katz,yara.katz@corvane.example,940533615,1967-07-11,Engineering,Senior Software Engineer,London,E1202,2021-06-30,,active,118500,CC-100
+E1250,Ari Ullman,ari.ullman@corvane.example,987969235,1969-11-13,Engineering,Engineering Manager,Berlin,E1047,2021-05-20,,active,133000,CC-100
+E1251,Felix Yamada,felix.yamada@corvane.example,929699833,1977-07-26,Engineering,Site Reliability Engineer,Remote,E1243,2021-11-08,,active,167500,CC-100
+E1252,Theo Torres,theo.torres@corvane.example,984029322,1979-12-24,Engineering,Software Engineer,New York,E1027,2025-02-07,2025-09-24,leaver,186000,CC-100
+E1253,Quinn Ilan,quinn.ilan@corvane.example,968200048,1972-06-21,Engineering,Site Reliability Engineer,New York,E1043,2021-06-24,,active,172500,CC-100
+E1254,Ella Haddad,ella.haddad@corvane.example,943871590,1962-02-06,Engineering,Software Engineer,New York,E1027,2022-05-20,,active,180000,CC-100
+E1255,Nadia Quint,nadia.quint@corvane.example,986323624,1998-12-10,Engineering,Software Engineer,New York,E1027,2018-05-02,,active,134000,CC-100
+E1256,Liam Rosen,liam.rosen@corvane.example,953634904,1991-07-19,Engineering,QA Engineer,Remote,E1135,2019-06-18,,active,100500,CC-100
+E1257,Adam Dahan,adam.dahan@corvane.example,994467462,1993-08-12,Engineering,Software Engineer,Tel Aviv,E1133,2019-11-19,2026-09-11,leaver,173500,CC-100
+E1258,Shira Okafor,shira.okafor@corvane.example,985387984,1964-01-13,Engineering,Software Engineer,Tel Aviv,E1243,2020-05-13,,active,150500,CC-100
+E1259,Jakob Vance,jakob.vance@corvane.example,972773030,1991-12-27,Engineering,Senior Software Engineer,Berlin,E1243,2022-07-11,,active,120000,CC-100
+E1260,Owen Dahan,owen.dahan@corvane.example,995107562,1972-03-26,Engineering,QA Engineer,New York,E1047,2026-08-07,2026-09-06,leaver,131500,CC-100
+E1261,Daniel Vidal,daniel.vidal@corvane.example,907963649,1979-11-25,Engineering,Senior Software Engineer,New York,E1027,2025-03-11,,active,137500,CC-100
+E1262,Hana Farah,hana.farah@corvane.example,934338831,1991-01-03,Engineering,Site Reliability Engineer,London,E1092,2018-11-19,,active,96000,CC-100
+E1263,Mira Weiss,mira.weiss@corvane.example,956583959,1991-11-27,Engineering,Software Engineer,Tel Aviv,E1133,2022-05-26,,on_leave,103000,CC-100
+E1264,Caleb Jansen,caleb.jansen@corvane.example,934014051,1972-01-14,Engineering,Software Engineer,Tel Aviv,E1202,2024-10-04,,active,124000,CC-100
+E1265,Lucia Amar,lucia.amar@corvane.example,976763995,1978-12-13,Engineering,Site Reliability Engineer,Tel Aviv,E1013,2018-11-23,,active,113500,CC-100
+E1266,Shira Torres,shira.torres@corvane.example,919722579,1993-05-24,Engineering,Senior Software Engineer,London,E1135,2018-09-30,,active,187500,CC-100
+E1267,Ines Sato,ines.sato@corvane.example,984809210,1991-12-03,Engineering,QA Engineer,Berlin,E1243,2018-05-22,,active,171000,CC-100
+E1268,Leo Cohen,leo.cohen@corvane.example,939427928,1998-08-18,Engineering,QA Engineer,London,E1133,2024-11-26,,active,182000,CC-100
+E1269,Lucia Duarte,lucia.duarte@corvane.example,959255431,1986-01-16,Engineering,Site Reliability Engineer,Tel Aviv,E1047,2020-10-02,,active,179000,CC-100
+E1270,Ruth Gonen,ruth.gonen@corvane.example,903460392,1976-03-19,Engineering,Senior Software Engineer,New York,E1013,2025-09-21,,active,142000,CC-100
+E1271,Lucia Mendes,lucia.mendes@corvane.example,903712990,1969-01-10,Engineering,Site Reliability Engineer,Remote,E1043,2024-10-14,2026-04-04,leaver,133000,CC-100
+E1272,Rina Vance,rina.vance@corvane.example,971393202,1979-02-06,Engineering,QA Engineer,New York,E1201,2019-11-27,,active,183000,CC-100
+E1273,Gal Lund,gal.lund@corvane.example,987214764,1978-10-24,Engineering,Senior Software Engineer,Tel Aviv,E1107,2025-12-03,,active,138000,CC-100
+E1274,Elias Oz,elias.oz@corvane.example,953039690,2001-06-06,Engineering,Staff Engineer,Remote,E1146,2020-03-08,,active,201000,CC-100
+E1275,Noa Katz,noa.katz@corvane.example,977239276,1975-03-21,Engineering,Site Reliability Engineer,Tel Aviv,E1061,2020-08-27,,active,169000,CC-100
+E1276,Elias Mizrahi,elias.mizrahi6@corvane.example,945845295,1995-01-15,Engineering,Software Engineer,Remote,E1133,2022-11-12,,active,154000,CC-100
+E1277,Sofia Elkin,sofia.elkin@corvane.example,957257165,1992-05-20,Engineering,Software Engineer,Tel Aviv,E1243,2018-03-12,2026-10-05,leaver,137500,CC-100
+E1278,Kai Elkin,kai.elkin@corvane.example,934218025,1977-08-27,Engineering,Site Reliability Engineer,Tel Aviv,E1107,2021-02-01,,active,112500,CC-100
+E1279,Noah Kessler,noah.kessler@corvane.example,961372687,1976-03-14,Engineering,QA Engineer,Tel Aviv,E1133,2019-11-09,,active,98500,CC-100
+E1280,Ella Tal,ella.tal@corvane.example,940915671,1999-12-14,Engineering,Staff Engineer,Berlin,E1135,2022-05-24,,active,145500,CC-100
+E1281,Maya Ilan,maya.ilan@corvane.example,944925403,1999-01-05,Engineering,Software Engineer,Tel Aviv,E1202,2022-10-30,,active,148500,CC-100
+E1282,Uma Carmi,uma.carmi@corvane.example,925055600,1993-03-12,Engineering,Senior Software Engineer,Tel Aviv,E1092,2021-01-30,,active,98000,CC-100
+E1283,Omar Vance,omar.vance@corvane.example,945171494,1998-08-25,Engineering,QA Engineer,Tel Aviv,E1013,2026-07-04,,active,177000,CC-100
+E1284,Mira Peretz,mira.peretz@corvane.example,957629850,2000-07-28,Engineering,Software Engineer,Tel Aviv,E1027,2026-03-28,,active,124500,CC-100
+E1285,Marco Kessler,marco.kessler@corvane.example,902182906,1966-01-07,Engineering,Software Engineer,Remote,E1107,2022-08-07,,active,124500,CC-100
+E1286,Jonas Vidal,jonas.vidal@corvane.example,990970444,1980-09-28,Engineering,Site Reliability Engineer,Berlin,E1250,2022-03-09,,active,127500,CC-100
+E1287,Ethan Gonen,ethan.gonen@corvane.example,969052364,2002-07-19,Engineering,Senior Software Engineer,Remote,E1027,2022-05-20,,active,160000,CC-100
+E1288,Daniel Navarro,daniel.navarro@corvane.example,940695737,2002-11-05,Engineering,Site Reliability Engineer,Tel Aviv,E1238,2024-03-15,,active,101500,CC-100
+E1289,Wes Haddad,wes.haddad@corvane.example,986392322,1989-03-16,Engineering,Senior Software Engineer,Berlin,E1043,2026-08-22,,active,115000,CC-100
+E1290,Erik Pinto,erik.pinto@corvane.example,913208021,1988-11-14,Engineering,QA Engineer,Tel Aviv,E1092,2023-01-13,,active,124000,CC-100
+E1291,Ari Rosen,ari.rosen@corvane.example,917975880,1983-04-06,Engineering,Software Engineer,New York,E1238,2020-11-22,,active,163500,CC-100
+E1292,Keren Brandt,keren.brandt@corvane.example,947268967,1991-02-13,Engineering,QA Engineer,New York,E1202,2018-12-01,,active,101500,CC-100
+E1293,Simon Eriksen,simon.eriksen@corvane.example,981459308,1970-09-21,Engineering,Software Engineer,Tel Aviv,E1043,2022-06-04,,active,109000,CC-100
+E1294,Ari Elkin,ari.elkin@corvane.example,987830072,1970-08-27,Engineering,Senior Software Engineer,London,E1107,2025-01-13,,active,132000,CC-100
+E1295,Mira Vance,mira.vance4@corvane.example,993114578,1965-01-21,Engineering,QA Engineer,New York,E1201,2022-09-21,,active,131500,CC-100
+E1296,Kai Holm,kai.holm@corvane.example,991550781,1963-07-17,Engineering,Site Reliability Engineer,Remote,E1013,2022-10-30,2026-02-15,leaver,97000,CC-100
+E1297,Clara Haddad,clara.haddad@corvane.example,955541974,1977-05-09,Engineering,Software Engineer,London,E1047,2021-12-19,,active,111000,CC-100
+E1298,Tariq Nagy,tariq.nagy@corvane.example,909975450,1998-02-09,Engineering,Staff Engineer,New York,E1027,2024-03-24,2026-02-17,leaver,151500,CC-100
+E1299,Talia Yamada,talia.yamada@corvane.example,989558317,1991-08-25,Engineering,Site Reliability Engineer,Tel Aviv,E1146,2026-01-09,,active,152000,CC-100
+E1300,Nadia Amar,nadia.amar@corvane.example,992590596,1979-02-22,Engineering,Software Engineer,New York,E1133,2020-04-06,,active,173500,CC-100
+E1301,Marco Dahan,marco.dahan@corvane.example,987866472,1966-10-22,Customer Support,Support Specialist,London,E1442,2019-01-12,,active,68500,CC-210
+E1302,Adam Pinto,adam.pinto@corvane.example,989720636,1993-01-16,Customer Support,Senior Support Specialist,London,E1406,2022-05-06,,active,82500,CC-210
+E1303,Felix Katz,felix.katz@corvane.example,989605027,1975-07-10,Customer Support,Senior Support Specialist,Tel Aviv,E1445,2024-04-09,,active,57500,CC-210
+E1304,Nadia Navarro,nadia.navarro@corvane.example,946922606,1998-01-07,Customer Support,Support Specialist,Remote,E1430,2020-07-30,,active,84000,CC-210
+E1305,Dina Rosen,dina.rosen@corvane.example,977441898,1982-03-06,Customer Support,Senior Support Specialist,London,E1406,2021-02-13,2025-10-05,leaver,55000,CC-210
+E1306,Wes Mizrahi,wes.mizrahi@corvane.example,923691703,2000-10-14,Customer Support,Support Specialist,Tel Aviv,E1445,2021-01-30,,active,78500,CC-210
+E1307,Vera Barak,vera.barak@corvane.example,970271284,2001-04-04,Customer Support,Support Team Lead,New York,E1410,2018-03-23,,active,54500,CC-210
+E1308,Dina Mendes,dina.mendes@corvane.example,925800732,1968-06-10,Customer Support,Support Specialist,Tel Aviv,E1312,2023-07-16,2026-04-24,leaver,55000,CC-210
+E1309,Jordan Cohen,jordan.cohen@corvane.example,932776917,1972-11-16,Customer Support,Support Specialist,Tel Aviv,E1430,2024-06-29,,active,77500,CC-210
+E1310,Bea Farah,bea.farah@corvane.example,957360191,1967-08-21,Customer Support,Support Specialist,Berlin,E1406,2024-08-26,,active,71500,CC-210
+E1311,Paula Tal,paula.tal@corvane.example,947966636,1968-01-06,Customer Support,Senior Support Specialist,Remote,E1336,2023-11-30,,active,81500,CC-210
+E1312,Amir Ilan,amir.ilan@corvane.example,933478307,1964-09-11,Customer Support,Support Manager,New York,E1357,2023-11-11,,active,55500,CC-210
+E1313,Samuel Yamada,samuel.yamada@corvane.example,952330769,1975-07-05,Customer Support,Support Team Lead,Remote,E1402,2020-04-21,,active,83000,CC-210
+E1314,Erik Kessler,erik.kessler@corvane.example,992283622,1973-10-08,Customer Support,Senior Support Specialist,Berlin,E1357,2024-09-02,,active,49000,CC-210
+E1315,Shira Cohen,shira.cohen@corvane.example,963310602,1984-10-28,Customer Support,Support Specialist,Berlin,E1433,2026-11-05,,active,56000,CC-210
+E1316,Bea Adler,bea.adler@corvane.example,947944989,1990-05-12,Customer Support,Support Specialist,London,E1415,2019-07-15,,active,59000,CC-210
+E1317,Noah Elkin,noah.elkin@corvane.example,954980066,1987-08-03,Customer Support,Support Specialist,Tel Aviv,E1355,2021-11-25,2026-04-12,leaver,62000,CC-210
+E1318,Sofia Gold,sofia.gold@corvane.example,913950390,1999-07-21,Customer Support,Support Manager,New York,E1445,2019-04-13,,active,90000,CC-210
+E1319,Jonas Vance,jonas.vance@corvane.example,979910858,1971-10-03,Customer Support,Support Specialist,Berlin,E1445,2019-06-09,,active,54000,CC-210
+E1320,Ella Duarte,ella.duarte@corvane.example,956248124,1980-12-19,Customer Support,Support Specialist,Berlin,E1402,2023-10-10,,active,81500,CC-210
+E1321,Jonas Ullman,jonas.ullman@corvane.example,998184972,1983-01-21,Customer Support,Senior Support Specialist,Tel Aviv,E1408,2025-02-09,,active,55500,CC-210
+E1322,Priya Holm,priya.holm@corvane.example,992399394,1998-08-05,Customer Support,Senior Support Specialist,New York,E1415,2025-09-13,,active,59500,CC-210
+E1323,Jordan Rosen,jordan.rosen@corvane.example,953122256,1984-04-06,Customer Support,Support Specialist,Tel Aviv,E1413,2024-07-09,,active,65000,CC-210
+E1324,Simon Lund,simon.lund@corvane.example,946899309,2002-03-04,Customer Support,Support Specialist,Tel Aviv,E1336,2023-05-20,2026-08-19,leaver,51000,CC-210
+E1325,Oren Ullman,oren.ullman8@corvane.example,996247227,1983-02-22,Customer Support,Support Specialist,Tel Aviv,E1409,2026-05-02,,active,71500,CC-210
+E1326,Lena Ito,lena.ito@corvane.example,979555299,1974-03-26,Customer Support,Senior Support Specialist,New York,E1433,2025-08-20,,active,80000,CC-210
+E1327,Talia Tal,talia.tal@corvane.example,978828069,1997-09-17,Customer Support,Support Specialist,Tel Aviv,E1357,2023-03-25,,active,50000,CC-210
+E1328,Keren Okafor,keren.okafor5@corvane.example,955993431,1976-07-09,Customer Support,Senior Support Specialist,Tel Aviv,E1313,2023-01-05,2026-07-10,leaver,64500,CC-210
+E1329,Liam Yamada,liam.yamada@corvane.example,969403203,1973-01-14,Customer Support,Support Specialist,Remote,E1313,2020-09-20,,active,75000,CC-210
+E1330,Samuel Vance,samuel.vance@corvane.example,934806951,1972-12-17,Customer Support,Senior Support Specialist,New York,E1430,2026-09-27,,active,57000,CC-210
+E1331,Clara Brandt,clara.brandt@corvane.example,954721890,1976-12-18,Customer Support,Support Specialist,New York,E1406,2021-07-11,,active,51500,CC-210
+E1332,Leo Amar,leo.amar@corvane.example,946525912,1983-11-27,Customer Support,Support Specialist,Tel Aviv,E1409,2022-12-29,,active,68500,CC-210
+E1333,Hugo Adler,hugo.adler@corvane.example,977836931,1967-05-26,Customer Support,Support Specialist,London,E1433,2021-01-19,,active,70000,CC-210
+E1334,Theo Zur,theo.zur@corvane.example,902873819,1985-08-08,Customer Support,Senior Support Specialist,New York,E1385,2021-05-30,,active,70500,CC-210
+E1335,Shira Rahav,shira.rahav@corvane.example,977729094,1985-03-12,Customer Support,Support Specialist,New York,E1415,2020-10-22,,active,50000,CC-210
+E1336,Erik Okafor,erik.okafor@corvane.example,950089656,1980-11-01,Customer Support,Support Team Lead,Remote,E1357,2022-01-22,,active,65000,CC-210
+E1337,Noa Tal,noa.tal@corvane.example,934293044,1981-01-24,Customer Support,Support Specialist,New York,E1361,2020-10-12,,active,83000,CC-210
+E1338,Shira Kessler,shira.kessler@corvane.example,954615795,1976-11-05,Customer Support,Support Specialist,New York,E1433,2022-01-03,,active,64000,CC-210
+E1339,Clara Jansen,clara.jansen@corvane.example,936537596,1969-09-23,Customer Support,Senior Support Specialist,Tel Aviv,E1408,2026-07-03,,active,56500,CC-210
+E1340,Vera Navarro,vera.navarro@corvane.example,912958121,1992-03-08,Customer Support,Senior Support Specialist,Remote,E1307,2022-07-20,,active,67500,CC-210
+E1341,Nadia Fischer,nadia.fischer@corvane.example,934344870,1980-06-18,Customer Support,Senior Support Specialist,Berlin,E1385,2018-09-07,,active,71500,CC-210
+E1342,Ruth Vance,ruth.vance@corvane.example,945029973,1982-01-17,Customer Support,Support Specialist,Tel Aviv,E1361,2026-04-09,,active,57500,CC-210
+E1343,Lena Adler,lena.adler@corvane.example,920991015,1987-08-18,Customer Support,Support Specialist,Tel Aviv,E1307,2021-05-27,,active,76500,CC-210
+E1344,Ravi Barak,ravi.barak@corvane.example,945668796,1992-10-07,Customer Support,Support Specialist,New York,E1406,2021-01-16,,active,71500,CC-210
+E1345,Marco Haddad,marco.haddad@corvane.example,940598766,1967-02-17,Customer Support,Support Specialist,New York,E1415,2018-06-04,,active,64000,CC-210
+E1346,Maya Mendes,maya.mendes@corvane.example,930582952,2002-03-28,Customer Support,Support Specialist,New York,E1336,2022-12-20,,active,64000,CC-210
+E1347,Erik Ito,erik.ito@corvane.example,962586673,1999-01-23,Customer Support,Support Specialist,New York,E1408,2020-01-13,,active,72500,CC-210
+E1348,Gal Farah,gal.farah@corvane.example,997989637,1997-05-28,Customer Support,Support Specialist,London,E1413,2021-04-15,,active,67000,CC-210
+E1349,Elias Rosen,elias.rosen@corvane.example,950567404,1977-07-22,Customer Support,Senior Support Specialist,London,E1361,2023-02-26,,active,78000,CC-210
+E1350,Jonas Adler,jonas.adler@corvane.example,960942787,1973-05-09,Customer Support,Senior Support Specialist,Tel Aviv,E1357,2018-03-18,,active,68500,CC-210
+E1351,Lucia Lund,lucia.lund@corvane.example,975919465,1982-05-04,Customer Support,Senior Support Specialist,Tel Aviv,E1410,2025-08-08,,active,53000,CC-210
+E1352,Yara Wolff,yara.wolff@corvane.example,951520345,2000-07-26,Customer Support,Senior Support Specialist,Berlin,E1409,2025-05-04,,active,72500,CC-210
+E1353,Uma Fischer,uma.fischer@corvane.example,947487625,1999-01-22,Customer Support,Senior Support Specialist,Remote,E1385,2025-11-02,2026-09-05,leaver,73000,CC-210
+E1354,Jordan Wolff,jordan.wolff@corvane.example,997927926,1982-03-05,Customer Support,Senior Support Specialist,London,E1410,2023-07-13,,active,50500,CC-210
+E1355,Gal Vidal,gal.vidal@corvane.example,932712359,1997-05-09,Customer Support,Support Team Lead,London,E1313,2020-08-29,,active,51500,CC-210
+E1356,Liam Vance,liam.vance@corvane.example,971769096,1967-11-05,Customer Support,Support Specialist,Tel Aviv,E1313,2022-08-24,,active,66000,CC-210
+E1357,Kai Dahan,kai.dahan@corvane.example,953838505,1992-08-17,Customer Support,Support Manager,New York,E1336,2023-10-01,,active,70500,CC-210
+E1358,Ivy Navarro,ivy.navarro@corvane.example,963356936,1971-07-16,Customer Support,Senior Support Specialist,Tel Aviv,E1413,2019-09-01,,active,60500,CC-210
+E1359,Erik Gold,erik.gold@corvane.example,926166422,1967-01-15,Customer Support,Support Specialist,London,E1355,2021-04-17,,on_leave,73500,CC-210
+E1360,Tom Adler,tom.adler@corvane.example,930320023,1981-11-21,Customer Support,Senior Support Specialist,Berlin,E1355,2021-06-27,,active,53000,CC-210
+E1361,Lucia Jansen,lucia.jansen@corvane.example,927863126,1976-06-14,Customer Support,Support Manager,London,E1355,2019-10-14,,active,63500,CC-210
+E1362,Hugo Kessler,hugo.kessler@corvane.example,944819218,1996-06-07,Customer Support,Support Specialist,New York,E1312,2018-12-29,,active,68500,CC-210
+E1363,Wes Eriksen,wes.eriksen@corvane.example,973664485,1963-08-06,Customer Support,Support Specialist,New York,E1307,2026-08-21,2026-09-20,leaver,50500,CC-210
+E1364,Ivy Mizrahi,ivy.mizrahi@corvane.example,938893294,1969-08-22,Customer Support,Senior Support Specialist,Remote,E1406,2022-10-28,,active,56500,CC-210
+E1365,Rina Kessler,rina.kessler@corvane.example,978272110,1976-11-28,Customer Support,Support Specialist,Tel Aviv,E1410,2024-08-26,2026-09-30,leaver,52500,CC-210
+E1366,Paula Rahav,paula.rahav@corvane.example,920440005,1986-05-09,Customer Support,Support Specialist,Tel Aviv,E1408,2026-11-16,,active,70500,CC-210
+E1367,Talia Ito,talia.ito@corvane.example,986562015,1980-11-19,Customer Support,Support Specialist,New York,E1312,2023-10-09,,active,76500,CC-210
+E1368,Noah Dahan,noah.dahan@corvane.example,924653843,1985-06-28,Customer Support,Support Specialist,Tel Aviv,E1402,2020-01-08,,active,78500,CC-210
+E1369,Felix Vidal,felix.vidal@corvane.example,900465253,1972-08-14,Customer Support,Support Specialist,New York,E1402,2020-12-08,,active,50000,CC-210
+E1370,Jakob Barak,jakob.barak@corvane.example,908461973,1996-09-05,Customer Support,Support Specialist,London,E1415,2019-01-03,,active,63000,CC-210
+E1371,Nadia Rahav,nadia.rahav@corvane.example,903703130,1962-08-20,Customer Support,Support Specialist,Remote,E1355,2020-06-02,,active,67500,CC-210
+E1372,Bea Cohen,bea.cohen@corvane.example,900320185,1977-01-07,Customer Support,Support Specialist,Berlin,E1433,2024-10-13,,active,58000,CC-210
+E1373,Ivy Nagy,ivy.nagy@corvane.example,981663669,1968-03-05,Customer Support,Support Specialist,Remote,E1402,2024-08-29,,on_leave,52000,CC-210
+E1374,Gal Okafor,gal.okafor@corvane.example,992079947,1966-06-13,Customer Support,Support Specialist,London,E1357,2024-06-18,,active,60000,CC-210
+E1375,Ruth Holm,ruth.holm@corvane.example,904272366,1999-06-08,Customer Support,Senior Support Specialist,London,E1413,2018-09-01,,active,71500,CC-210
+E1376,Noa Kessler,noa.kessler@corvane.example,985845023,1993-03-11,Customer Support,Senior Support Specialist,Berlin,E1312,2022-04-11,,active,48500,CC-210
+E1377,Leo Gonen,leo.gonen@corvane.example,991115684,1971-11-14,Customer Support,Support Specialist,Tel Aviv,E1410,2018-05-06,,active,72000,CC-210
+E1378,Simon Ullman,simon.ullman@corvane.example,999463615,1976-06-09,Customer Support,Senior Support Specialist,Tel Aviv,E1357,2021-06-29,,active,52500,CC-210
+E1379,Shira Oz,shira.oz@corvane.example,946970027,2000-01-01,Customer Support,Senior Support Specialist,Remote,E1385,2019-05-26,,active,49000,CC-210
+E1380,Amir Sato,amir.sato@corvane.example,981154958,1973-04-06,Customer Support,Support Specialist,New York,E1409,2023-06-21,2025-11-11,leaver,53500,CC-210
+E1381,Owen Tal,owen.tal@corvane.example,948464714,1998-09-27,Customer Support,Senior Support Specialist,London,E1442,2019-04-29,,active,61500,CC-210
+E1382,Hugo Ilan,hugo.ilan@corvane.example,956252365,1975-09-05,Customer Support,Senior Support Specialist,Tel Aviv,E1361,2023-10-05,,active,65000,CC-210
+E1383,Bea Navarro,bea.navarro@corvane.example,983995242,1965-11-24,Customer Support,Support Specialist,New York,E1336,2022-01-10,,active,78000,CC-210
+E1384,Dina Peretz,dina.peretz@corvane.example,927412700,1997-06-03,Customer Support,Support Specialist,Berlin,E1385,2026-04-18,,active,65000,CC-210
+E1385,Amir Mizrahi,amir.mizrahi@corvane.example,938422268,1966-04-27,Customer Support,Support Manager,London,E1442,2024-09-09,,active,85000,CC-210
+E1386,Tom Navarro,tom.navarro@corvane.example,999813132,1974-08-18,Customer Support,Support Specialist,New York,E1355,2023-01-26,,active,71000,CC-210
+E1387,Adam Vidal,adam.vidal@corvane.example,948713235,1988-03-06,Customer Support,Support Specialist,London,E1413,2025-01-08,,active,54500,CC-210
+E1388,Shira Rosen,shira.rosen@corvane.example,971993084,1990-03-07,Customer Support,Support Specialist,Berlin,E1361,2023-05-19,,active,72500,CC-210
+E1389,Clara Elkin,clara.elkin@corvane.example,948177563,2002-11-04,Customer Support,Support Specialist,Remote,E1413,2020-03-03,,active,67000,CC-210
+E1390,Erik Katz,erik.katz@corvane.example,998040943,1990-03-23,Customer Support,Senior Support Specialist,Tel Aviv,E1355,2018-07-21,,active,72000,CC-210
+E1391,Leo Levin,leo.levin@corvane.example,953651486,1964-05-01,Customer Support,Support Specialist,New York,E1336,2020-12-11,,active,51000,CC-210
+E1392,Bea Jansen,bea.jansen@corvane.example,978025229,1990-02-03,Customer Support,Senior Support Specialist,Tel Aviv,E1433,2026-09-17,,active,54000,CC-210
+E1393,Lucia Rosen,lucia.rosen@corvane.example,984536896,1980-06-09,Customer Support,Support Specialist,London,E1445,2023-01-23,,active,70500,CC-210
+E1394,Jakob Weiss,jakob.weiss@corvane.example,952561413,1993-03-20,Customer Support,Senior Support Specialist,Tel Aviv,E1442,2026-07-13,,active,54000,CC-210
+E1395,Sofia Brandt,sofia.brandt@corvane.example,979424181,2000-01-28,Customer Support,Support Specialist,New York,E1445,2019-03-17,,active,73000,CC-210
+E1396,Liam Nagy,liam.nagy@corvane.example,928525187,1967-11-21,Customer Support,Support Specialist,London,E1409,2019-10-10,,active,79500,CC-210
+E1397,Felix Katz,felix.katz7@corvane.example,999208564,1963-05-18,Customer Support,Support Specialist,New York,E1413,2021-02-15,,active,62000,CC-210
+E1398,Adam Holm,adam.holm@corvane.example,900449679,1991-10-04,Customer Support,Support Specialist,London,E1357,2018-05-11,,active,66000,CC-210
+E1399,Elias Pinto,elias.pinto@corvane.example,971192851,1996-02-16,Customer Support,Support Specialist,Remote,E1313,2023-05-01,,active,58000,CC-210
+E1400,Jonas Tal,jonas.tal@corvane.example,959004904,1973-06-17,Customer Support,Support Specialist,Remote,E1408,2019-10-24,,active,81500,CC-210
+E1401,Tom Rahav,tom.rahav@corvane.example,936369719,1964-05-28,Customer Support,Support Specialist,Remote,E1312,2018-09-16,,active,53500,CC-210
+E1402,Oren Levin,oren.levin@corvane.example,921532743,1988-09-11,Customer Support,Support Manager,Tel Aviv,E1442,2023-12-05,,active,60000,CC-210
+E1403,Uma Wolff,uma.wolff@corvane.example,926206525,1969-06-10,Customer Support,Support Specialist,Tel Aviv,E1313,2018-09-14,,active,63500,CC-210
+E1404,Vera Carmi,vera.carmi@corvane.example,920302320,1968-01-10,Customer Support,Support Specialist,London,E1402,2026-09-05,,active,49500,CC-210
+E1405,Avery Amar,avery.amar@corvane.example,999558760,2000-01-08,Customer Support,Senior Support Specialist,London,E1385,2019-04-07,,active,84000,CC-210
+E1406,Liam Wolff,liam.wolff@corvane.example,969125442,2002-09-06,Customer Support,Support Team Lead,New York,E1409,2022-03-04,,active,79500,CC-210
+E1407,Bea Duarte,bea.duarte@corvane.example,970138079,1977-09-03,Customer Support,Support Specialist,Tel Aviv,E1312,2020-02-02,,active,74500,CC-210
+E1408,Lucia Pinto,lucia.pinto@corvane.example,915410682,1974-11-11,Customer Support,Support Team Lead,New York,E1445,2026-02-28,,active,78500,CC-210
+E1409,Leo Vance,leo.vance@corvane.example,905730719,2002-06-15,Customer Support,Support Manager,Tel Aviv,E1406,2021-02-18,,active,74000,CC-210
+E1410,Mira Carmi,mira.carmi@corvane.example,940336829,2002-01-08,Customer Support,Support Team Lead,Tel Aviv,E1415,2020-07-07,,active,49500,CC-210
+E1411,Alma Carmi,alma.carmi@corvane.example,950145748,1993-05-16,Customer Support,Support Specialist,Tel Aviv,E1413,2022-04-21,,active,64500,CC-210
+E1412,Tariq Pinto,tariq.pinto@corvane.example,980641641,1990-05-19,Customer Support,Support Specialist,Remote,E1442,2023-06-26,,active,81000,CC-210
+E1413,Shira Katz,shira.katz@corvane.example,956806897,1999-04-05,Customer Support,Support Manager,Tel Aviv,E1415,2024-08-24,,active,56500,CC-210
+E1414,Caleb Stern,caleb.stern@corvane.example,908119449,1972-12-06,Customer Support,Senior Support Specialist,Tel Aviv,E1433,2024-11-20,,active,53500,CC-210
+E1415,Lior Carmi,lior.carmi@corvane.example,979986783,1998-01-21,Customer Support,Support Team Lead,Tel Aviv,E1430,2025-10-29,,active,48500,CC-210
+E1416,Zoe Weiss,zoe.weiss@corvane.example,943998310,1996-08-23,Customer Support,Support Specialist,Remote,E1413,2024-01-30,,active,65000,CC-210
+E1417,Felix Peretz,felix.peretz@corvane.example,950390013,1996-03-07,Customer Support,Support Specialist,Tel Aviv,E1442,2024-12-01,,active,83500,CC-210
+E1418,Noa Zur,noa.zur@corvane.example,975862814,1967-11-28,Customer Support,Senior Support Specialist,New York,E1410,2020-07-21,,on_leave,52500,CC-210
+E1419,Owen Cohen,owen.cohen@corvane.example,907271316,2002-02-09,Customer Support,Support Specialist,Remote,E1336,2021-08-01,,active,76500,CC-210
+E1420,Adam Sato,adam.sato@corvane.example,945495091,1995-12-06,Customer Support,Support Specialist,Remote,E1313,2022-10-04,,active,71500,CC-210
+E1421,Tom Farah,tom.farah@corvane.example,965335029,1997-02-06,Customer Support,Senior Support Specialist,London,E1318,2019-08-22,,active,48500,CC-210
+E1422,Caleb Vance,caleb.vance@corvane.example,962642864,1981-05-17,Customer Support,Support Specialist,New York,E1402,2018-07-05,,active,69500,CC-210
+E1423,Caleb Vidal,caleb.vidal@corvane.example,937003739,1969-05-20,Customer Support,Support Specialist,Berlin,E1402,2019-11-27,,active,57000,CC-210
+E1424,Bea Okafor,bea.okafor@corvane.example,930319363,1981-10-15,Customer Support,Support Specialist,London,E1313,2019-07-03,,active,61000,CC-210
+E1425,Owen Amar,owen.amar@corvane.example,945656585,1964-05-11,Customer Support,Support Specialist,Tel Aviv,E1445,2023-11-15,,active,84000,CC-210
+E1426,Keren Peretz,keren.peretz@corvane.example,922968441,1962-03-19,Customer Support,Senior Support Specialist,New York,E1406,2020-06-29,,active,56500,CC-210
+E1427,Hugo Rosen,hugo.rosen@corvane.example,928307560,1992-02-15,Customer Support,Senior Support Specialist,Berlin,E1410,2023-08-26,,active,50500,CC-210
+E1428,Ravi Pinto,ravi.pinto@corvane.example,982927972,1970-06-15,Customer Support,Senior Support Specialist,Tel Aviv,E1433,2021-10-06,,active,78000,CC-210
+E1429,Adam Barak,adam.barak@corvane.example,920541018,1991-06-13,Customer Support,Support Specialist,Berlin,E1430,2018-04-06,,active,52500,CC-210
+E1430,Lena Ilan,lena.ilan@corvane.example,919857763,1985-02-11,Customer Support,Support Manager,Tel Aviv,E1408,2026-09-04,,active,56500,CC-210
+E1431,Ethan Tal,ethan.tal@corvane.example,955399019,1982-09-04,Customer Support,Senior Support Specialist,Tel Aviv,E1361,2018-05-24,,active,76000,CC-210
+E1432,Marco Eriksen,marco.eriksen@corvane.example,971023098,1986-01-01,Customer Support,Support Specialist,New York,E1406,2020-02-24,,active,80000,CC-210
+E1433,Clara Stern,clara.stern@corvane.example,951398288,1966-05-11,Customer Support,Support Team Lead,Berlin,E1355,2025-05-06,,active,80000,CC-210
+E1434,Vera Rosen,vera.rosen@corvane.example,978901981,1999-02-20,Customer Support,Senior Support Specialist,Tel Aviv,E1313,2026-02-07,,active,77000,CC-210
+E1435,Quinn Sato,quinn.sato@corvane.example,918167974,1968-12-10,Customer Support,Support Specialist,Tel Aviv,E1406,2018-08-26,,active,79000,CC-210
+E1436,Lucia Eriksen,lucia.eriksen@corvane.example,909706178,1975-02-10,Customer Support,Senior Support Specialist,New York,E1402,2022-03-07,,active,75000,CC-210
+E1437,Kai Haddad,kai.haddad@corvane.example,972417679,1999-10-15,Customer Support,Support Specialist,London,E1415,2018-05-13,,active,49500,CC-210
+E1438,Noah Amar,noah.amar@corvane.example,953640968,1999-12-01,Customer Support,Senior Support Specialist,Remote,E1307,2024-10-09,,active,52000,CC-210
+E1439,Rina Ito,rina.ito@corvane.example,938628526,1986-07-07,Customer Support,Senior Support Specialist,Tel Aviv,E1307,2019-03-23,,active,79500,CC-210
+E1440,Elias Torres,elias.torres@corvane.example,959221581,1977-11-01,Customer Support,Support Specialist,Tel Aviv,E1433,2021-07-11,,active,48500,CC-210
+E1441,Tariq Amar,tariq.amar@corvane.example,922872296,2002-02-24,Customer Support,Support Specialist,Tel Aviv,E1445,2021-05-26,,on_leave,50000,CC-210
+E1442,Bea Mizrahi,bea.mizrahi@corvane.example,960288116,1980-03-22,Customer Support,Support Manager,London,E1313,2025-03-31,,active,50000,CC-210
+E1443,Lior Kessler,lior.kessler@corvane.example,903040384,1985-12-12,Customer Support,Support Specialist,Tel Aviv,E1433,2025-04-20,,active,84500,CC-210
+E1444,Ari Torres,ari.torres@corvane.example,994544773,2001-09-15,Customer Support,Support Specialist,Tel Aviv,E1385,2025-11-26,,active,50500,CC-210
+E1445,Julia Haddad,julia.haddad@corvane.example,963094461,1965-07-02,Customer Support,Support Team Lead,London,E1415,2019-02-17,,active,48500,CC-210
+E1446,Elias Vance,elias.vance@corvane.example,966171282,1980-03-04,Customer Support,Support Specialist,Remote,E1409,2022-04-22,,active,82500,CC-210
+E1447,Ravi Stern,ravi.stern@corvane.example,977169424,2001-10-13,Customer Support,Senior Support Specialist,Berlin,E1442,2021-03-30,,active,73500,CC-210
+E1448,Noah Okafor,noah.okafor@corvane.example,919016964,1972-12-09,Customer Support,Support Specialist,New York,E1313,2022-07-26,,active,75500,CC-210
+E1449,Lucia Stern,lucia.stern@corvane.example,945236107,1975-07-13,Customer Support,Support Specialist,Berlin,E1385,2023-10-19,,on_leave,84000,CC-210
+E1450,Kai Amar,kai.amar@corvane.example,950644898,1966-02-21,Customer Support,Support Specialist,Tel Aviv,E1307,2020-10-11,,active,59500,CC-210
+E1451,Hana Ullman,hana.ullman@corvane.example,905589073,1964-10-12,Operations,Logistics Coordinator,Tel Aviv,E1498,2021-08-25,,active,88000,CC-220
+E1452,Tom Zur,tom.zur@corvane.example,907693600,1972-07-10,Operations,Logistics Coordinator,New York,E1505,2025-09-19,,active,101500,CC-220
+E1453,Lior Okafor,lior.okafor@corvane.example,913781613,1991-06-26,Operations,Operations Manager,London,E1515,2024-11-15,,active,66000,CC-220
+E1454,Felix Farah,felix.farah@corvane.example,982484701,1969-08-25,Operations,Procurement Specialist,Tel Aviv,E1498,2024-01-15,,active,64500,CC-220
+E1455,Ruth Weiss,ruth.weiss4@corvane.example,909458234,2002-12-21,Operations,Logistics Coordinator,New York,E1474,2019-12-03,,active,77500,CC-220
+E1456,Ruth Fischer,ruth.fischer@corvane.example,927083972,1962-09-06,Operations,Operations Analyst,London,E1477,2026-03-22,,active,79500,CC-220
+E1457,Lior Oz,lior.oz@corvane.example,924066863,1983-01-21,Operations,Operations Analyst,London,E1529,2018-11-14,,active,78500,CC-220
+E1458,Nadia Yamada,nadia.yamada@corvane.example,967080094,1996-01-09,Operations,Procurement Specialist,Remote,E1564,2026-04-13,,active,103000,CC-220
+E1459,Keren Lund,keren.lund@corvane.example,905589404,1992-06-21,Operations,Logistics Coordinator,London,E1515,2023-06-11,,active,110000,CC-220
+E1460,Dina Gonen,dina.gonen@corvane.example,954968541,1963-01-14,Operations,Operations Analyst,Berlin,E1564,2021-09-11,,active,95000,CC-220
+E1461,Lena Holm,lena.holm@corvane.example,968150466,1999-05-01,Operations,Operations Analyst,London,E1529,2022-12-11,,active,103500,CC-220
+E1462,Adam Ullman,adam.ullman@corvane.example,942533795,1989-05-19,Operations,Operations Analyst,Remote,E1564,2024-02-13,,active,69000,CC-220
+E1463,Mira Haddad,mira.haddad@corvane.example,905898490,1978-10-05,Operations,Operations Analyst,Remote,E1477,2024-09-05,,active,70500,CC-220
+E1464,Hana Mizrahi,hana.mizrahi@corvane.example,933673642,1997-10-21,Operations,Operations Analyst,Remote,E1547,2020-02-15,,active,65500,CC-220
+E1465,Uma Katz,uma.katz@corvane.example,931026009,2001-02-10,Operations,Logistics Coordinator,London,E1498,2019-01-06,,active,99500,CC-220
+E1466,Talia Dahan,talia.dahan@corvane.example,907736060,1989-10-28,Operations,Operations Analyst,New York,E1498,2024-07-13,2026-04-16,leaver,105000,CC-220
+E1467,Marco Pinto,marco.pinto@corvane.example,964635221,1965-01-26,Operations,Operations Analyst,Tel Aviv,E1505,2025-11-24,,active,97000,CC-220
+E1468,Yara Peretz,yara.peretz@corvane.example,955371562,1975-09-17,Operations,Procurement Specialist,Tel Aviv,E1498,2022-04-26,,active,92500,CC-220
+E1469,Daniel Mendes,daniel.mendes@corvane.example,924442924,1981-06-28,Operations,Operations Analyst,Remote,E1498,2018-08-14,,active,84000,CC-220
+E1470,Lior Vance,lior.vance@corvane.example,976654186,1966-05-17,Operations,Operations Analyst,Remote,E1474,2020-12-13,,active,81500,CC-220
+E1471,Ines Weiss,ines.weiss@corvane.example,978804318,1970-09-14,Operations,Operations Analyst,Tel Aviv,E1547,2019-06-26,,active,98500,CC-220
+E1472,Julia Brandt,julia.brandt@corvane.example,994131514,1986-11-03,Operations,Procurement Specialist,Tel Aviv,E1505,2023-05-24,,active,94500,CC-220
+E1473,Felix Pinto,felix.pinto@corvane.example,980574008,1962-12-11,Operations,Logistics Coordinator,London,E1453,2021-02-21,,active,93000,CC-220
+E1474,Erik Quint,erik.quint@corvane.example,988204830,1964-06-26,Operations,Operations Manager,Berlin,E1477,2024-12-21,,active,97500,CC-220
+E1475,Marco Elkin,marco.elkin@corvane.example,934953381,1997-10-10,Operations,Procurement Specialist,Remote,E1544,2021-11-20,,active,107000,CC-220
+E1476,Daniel Rahav,daniel.rahav@corvane.example,988649992,1981-10-22,Operations,Operations Analyst,Remote,E1474,2018-05-21,,active,75500,CC-220
+E1477,Ines Vidal,ines.vidal@corvane.example,903136216,1963-11-09,Operations,Operations Manager,Tel Aviv,E1474,2019-03-21,,active,77000,CC-220
+E1478,Sofia Tal,sofia.tal@corvane.example,984421610,2000-09-07,Operations,Operations Analyst,Tel Aviv,E1564,2020-04-20,2026-01-11,leaver,87000,CC-220
+E1479,Ruth Dahan,ruth.dahan@corvane.example,971397674,1972-01-25,Operations,Logistics Coordinator,Tel Aviv,E1474,2019-10-09,,active,88000,CC-220
+E1480,Samuel Levin,samuel.levin@corvane.example,926479874,2002-09-27,Operations,Operations Analyst,London,E1505,2018-05-07,,active,96500,CC-220
+E1481,Adam Yamada,adam.yamada@corvane.example,984113647,1973-04-23,Operations,Logistics Coordinator,London,E1498,2020-10-08,,active,100500,CC-220
+E1482,Talia Lund,talia.lund@corvane.example,970120002,1989-09-20,Operations,Logistics Coordinator,Tel Aviv,E1498,2024-12-14,,active,107500,CC-220
+E1483,Ravi Ito,ravi.ito@corvane.example,954933206,1969-11-10,Operations,Procurement Specialist,Tel Aviv,E1453,2023-09-22,,active,85000,CC-220
+E1484,Clara Yamada,clara.yamada@corvane.example,951218726,1976-08-04,Operations,Operations Analyst,Tel Aviv,E1515,2024-05-08,,active,91500,CC-220
+E1485,Zoe Holm,zoe.holm@corvane.example,946025566,1965-06-20,Operations,Procurement Specialist,Tel Aviv,E1515,2018-10-02,,active,87500,CC-220
+E1486,Tariq Vance,tariq.vance@corvane.example,909143893,2000-11-08,Operations,Procurement Specialist,Tel Aviv,E1474,2022-09-28,,active,63500,CC-220
+E1487,Julia Wolff,julia.wolff@corvane.example,938709250,1979-07-02,Operations,Operations Analyst,Tel Aviv,E1547,2026-09-27,,active,105000,CC-220
+E1488,Ines Quint,ines.quint@corvane.example,920089950,1978-01-09,Operations,Operations Analyst,Berlin,E1564,2023-08-16,,active,95000,CC-220
+E1489,Quinn Quint,quinn.quint@corvane.example,912046307,1993-04-01,Operations,Operations Analyst,New York,E1529,2020-12-31,,active,88500,CC-220
+E1490,Nadia Nagy,nadia.nagy@corvane.example,945418374,1984-02-12,Operations,Logistics Coordinator,London,E1505,2022-09-12,,active,69500,CC-220
+E1491,Keren Barak,keren.barak@corvane.example,969446277,1985-12-11,Operations,Operations Analyst,New York,E1474,2021-06-23,,active,62500,CC-220
+E1492,Avery Quint,avery.quint@corvane.example,925247611,1993-01-10,Operations,Operations Analyst,Tel Aviv,E1544,2021-01-26,,active,97000,CC-220
+E1493,Quinn Duarte,quinn.duarte@corvane.example,983474131,1993-12-18,Operations,Logistics Coordinator,Remote,E1529,2018-07-16,,active,99500,CC-220
+E1494,Owen Brandt,owen.brandt@corvane.example,918083429,1990-07-27,Operations,Procurement Specialist,Remote,E1505,2019-05-19,2026-02-23,leaver,62500,CC-220
+E1495,Julia Zur,julia.zur@corvane.example,942111857,1988-05-27,Operations,Operations Analyst,New York,E1453,2025-07-09,,active,76500,CC-220
+E1496,Erik Mendes,erik.mendes@corvane.example,936477728,1977-12-12,Operations,Operations Analyst,Tel Aviv,E1497,2025-12-14,,active,78000,CC-220
+E1497,Lena Lund,lena.lund@corvane.example,964369961,1994-09-18,Operations,Operations Manager,Tel Aviv,E1564,2019-11-30,,active,107500,CC-220
+E1498,Marco Katz,marco.katz@corvane.example,933444994,1988-06-20,Operations,Operations Manager,New York,E1564,2025-03-19,,active,74000,CC-220
+E1499,Tariq Weiss,tariq.weiss@corvane.example,901206631,1972-12-24,Operations,Operations Analyst,Remote,E1497,2025-01-22,,active,60500,CC-220
+E1500,Rina Stern,rina.stern@corvane.example,937067551,1985-05-05,Operations,Procurement Specialist,New York,E1477,2023-07-22,,active,61000,CC-220
+E1501,Daniel Amar,daniel.amar@corvane.example,960643609,1978-04-22,Operations,Operations Analyst,London,E1453,2025-08-26,2026-05-20,leaver,76500,CC-220
+E1502,Keren Vance,keren.vance@corvane.example,936750413,1994-12-01,Operations,Procurement Specialist,Tel Aviv,E1474,2019-11-20,,active,62000,CC-220
+E1503,Ivy Rosen,ivy.rosen@corvane.example,986631000,1983-04-02,Operations,Procurement Specialist,London,E1497,2023-04-27,,active,71000,CC-220
+E1504,Nina Oz,nina.oz@corvane.example,928531813,1963-09-10,Operations,Logistics Coordinator,London,E1547,2023-09-03,,active,89500,CC-220
+E1505,Theo Yamada,theo.yamada@corvane.example,979436011,1967-11-07,Operations,Operations Manager,Tel Aviv,E1547,2024-03-26,,active,65500,CC-220
+E1506,Lucia Mizrahi,lucia.mizrahi@corvane.example,995248887,2001-10-17,Operations,Logistics Coordinator,London,E1497,2020-09-03,,active,62000,CC-220
+E1507,Caleb Holm,caleb.holm@corvane.example,935946517,1989-04-19,Operations,Logistics Coordinator,Tel Aviv,E1529,2022-09-04,,active,69000,CC-220
+E1508,Ari Yamada,ari.yamada@corvane.example,969882737,1980-02-23,Operations,Operations Analyst,London,E1505,2023-05-02,,active,98500,CC-220
+E1509,Zoe Rahav,zoe.rahav@corvane.example,935738146,1968-04-19,Operations,Operations Analyst,Remote,E1544,2024-05-19,,active,58000,CC-220
+E1510,Julia Navarro,julia.navarro@corvane.example,976859272,1988-07-14,Operations,Logistics Coordinator,London,E1453,2021-08-29,,active,73500,CC-220
+E1511,Alma Navarro,alma.navarro@corvane.example,967189937,1975-07-24,Operations,Operations Analyst,Tel Aviv,E1547,2018-03-16,,active,105500,CC-220
+E1512,Tom Vidal,tom.vidal@corvane.example,971608716,1974-04-01,Operations,Operations Analyst,London,E1515,2020-09-03,,active,102500,CC-220
+E1513,Zoe Carmi,zoe.carmi@corvane.example,975493545,1984-01-02,Operations,Operations Analyst,Tel Aviv,E1497,2021-05-06,,active,77500,CC-220
+E1514,Marco Ullman,marco.ullman@corvane.example,953004439,1968-03-20,Operations,Procurement Specialist,New York,E1505,2026-09-01,,active,57000,CC-220
+E1515,Sofia Zur,sofia.zur@corvane.example,955953195,1993-03-21,Operations,Operations Manager,New York,E1477,2020-09-29,,active,82000,CC-220
+E1516,Simon Katz,simon.katz@corvane.example,934811761,1969-10-12,Operations,Procurement Specialist,Tel Aviv,E1474,2026-07-22,,active,87000,CC-220
+E1517,Adam Mizrahi,adam.mizrahi@corvane.example,959457839,1963-06-25,Operations,Logistics Coordinator,New York,E1515,2018-10-18,,active,81000,CC-220
+E1518,Felix Duarte,felix.duarte@corvane.example,993557800,1978-03-19,Operations,Operations Analyst,New York,E1497,2025-05-12,,active,94000,CC-220
+E1519,Ari Duarte,ari.duarte@corvane.example,902468313,1990-07-13,Operations,Logistics Coordinator,New York,E1544,2024-10-14,,active,84500,CC-220
+E1520,Mira Mendes,mira.mendes@corvane.example,946863370,1996-12-25,Operations,Operations Analyst,Tel Aviv,E1544,2022-02-26,,active,56500,CC-220
+E1521,Yara Okafor,yara.okafor@corvane.example,913237863,1994-12-01,Operations,Procurement Specialist,Berlin,E1453,2026-07-01,,active,65000,CC-220
+E1522,Liam Vidal,liam.vidal@corvane.example,935652701,2002-05-09,Operations,Procurement Specialist,Tel Aviv,E1547,2022-02-02,,active,59000,CC-220
+E1523,Liam Duarte,liam.duarte@corvane.example,914871298,1986-05-17,Operations,Operations Analyst,London,E1474,2023-02-11,,active,62500,CC-220
+E1524,Keren Yamada,keren.yamada@corvane.example,922912647,1971-06-22,Operations,Procurement Specialist,Tel Aviv,E1474,2022-05-10,,active,97000,CC-220
+E1525,Owen Quint,owen.quint@corvane.example,922122171,1978-04-13,Operations,Procurement Specialist,Remote,E1547,2022-02-17,,active,70500,CC-220
+E1526,Keren Farah,keren.farah@corvane.example,986666311,2000-06-24,Operations,Logistics Coordinator,Tel Aviv,E1477,2025-12-11,,active,94000,CC-220
+E1527,Ruth Amar,ruth.amar@corvane.example,953847464,1964-05-28,Operations,Operations Analyst,Berlin,E1515,2023-11-14,,active,89500,CC-220
+E1528,Amir Oz,amir.oz@corvane.example,992312892,1981-03-13,Operations,Operations Analyst,London,E1515,2019-11-19,,active,74000,CC-220
+E1529,Ines Navarro,ines.navarro@corvane.example,974517450,1987-06-10,Operations,Operations Manager,Berlin,E1474,2018-08-05,,active,59500,CC-220
+E1530,Hugo Fischer,hugo.fischer@corvane.example,966330409,1986-03-16,Operations,Logistics Coordinator,London,E1544,2021-10-08,,active,95000,CC-220
+E1531,Gal Dahan,gal.dahan@corvane.example,976687756,1976-06-25,Operations,Procurement Specialist,Remote,E1515,2022-03-21,,active,73500,CC-220
+E1532,Ari Brandt,ari.brandt@corvane.example,958819708,1989-09-23,Operations,Procurement Specialist,Tel Aviv,E1453,2021-01-20,,active,82500,CC-220
+E1533,Marco Weiss,marco.weiss@corvane.example,932988991,1983-09-12,Operations,Logistics Coordinator,New York,E1547,2019-04-29,,active,71000,CC-220
+E1534,Theo Sato,theo.sato@corvane.example,914585088,1984-04-28,Operations,Procurement Specialist,London,E1477,2023-05-21,,active,88000,CC-220
+E1535,Uma Mendes,uma.mendes@corvane.example,944111640,1984-02-16,Operations,Procurement Specialist,Berlin,E1515,2026-06-18,,active,68000,CC-220
+E1536,Erik Elkin,erik.elkin@corvane.example,998276778,2002-07-24,Operations,Operations Analyst,New York,E1477,2026-09-18,,active,103000,CC-220
+E1537,Jakob Elkin,jakob.elkin@corvane.example,983604091,1992-02-01,Operations,Logistics Coordinator,Remote,E1453,2020-07-25,,active,92500,CC-220
+E1538,Jakob Vidal,jakob.vidal@corvane.example,918034851,1980-04-03,Operations,Logistics Coordinator,Tel Aviv,E1474,2018-08-24,,active,101500,CC-220
+E1539,Yara Gonen,yara.gonen@corvane.example,920489796,1998-06-01,Operations,Operations Analyst,New York,E1477,2024-05-15,,active,73000,CC-220
+E1540,Hana Rosen,hana.rosen@corvane.example,914890017,1965-10-23,Operations,Procurement Specialist,Remote,E1477,2020-07-29,,active,75000,CC-220
+E1541,Noah Levin,noah.levin@corvane.example,953704582,1977-11-02,Operations,Operations Analyst,Berlin,E1564,2020-08-01,,active,59000,CC-220
+E1542,Vera Lund,vera.lund@corvane.example,929066967,1967-09-16,Operations,Procurement Specialist,Remote,E1544,2022-01-07,,active,94500,CC-220
+E1543,Noa Elkin,noa.elkin@corvane.example,938881752,1974-03-25,Operations,Logistics Coordinator,Tel Aviv,E1505,2026-10-13,,on_leave,101500,CC-220
+E1544,Ethan Fischer,ethan.fischer@corvane.example,986417822,1963-10-02,Operations,Operations Manager,Tel Aviv,E1547,2023-03-22,,active,57000,CC-220
+E1545,Keren Elkin,keren.elkin@corvane.example,920451119,1968-11-22,Operations,Operations Analyst,New York,E1544,2022-10-02,,active,58500,CC-220
+E1546,Yara Holm,yara.holm@corvane.example,917743841,2001-12-05,Operations,Operations Analyst,Remote,E1453,2019-06-21,,active,78500,CC-220
+E1547,Nina Vance,nina.vance@corvane.example,973101090,1980-11-25,Operations,Operations Manager,Tel Aviv,E1497,2021-01-26,,active,57500,CC-220
+E1548,Daniel Pinto,daniel.pinto@corvane.example,999664451,1982-03-10,Operations,Operations Analyst,Tel Aviv,E1515,2026-09-19,,active,57000,CC-220
+E1549,Ivy Oz,ivy.oz@corvane.example,940300841,1982-02-01,Operations,Operations Analyst,New York,E1547,2026-04-21,,active,90500,CC-220
+E1550,Ines Elkin,ines.elkin@corvane.example,966027013,1990-08-07,Operations,Procurement Specialist,Tel Aviv,E1498,2022-07-17,,active,57000,CC-220
+E1551,Hana Vance,hana.vance@corvane.example,989124086,1970-01-02,Operations,Operations Analyst,New York,E1477,2025-09-21,,active,91500,CC-220
+E1552,Avery Vance,avery.vance@corvane.example,994425684,1966-09-04,Operations,Procurement Specialist,Tel Aviv,E1497,2024-07-13,,active,63000,CC-220
+E1553,Gal Peretz,gal.peretz@corvane.example,924892672,1979-01-14,Operations,Operations Analyst,Remote,E1497,2025-09-10,,on_leave,81000,CC-220
+E1554,Yara Brandt,yara.brandt@corvane.example,961986460,1992-11-02,Operations,Logistics Coordinator,Tel Aviv,E1547,2023-11-11,,active,105000,CC-220
+E1555,Paula Pinto,paula.pinto@corvane.example,926691205,1974-10-25,Operations,Procurement Specialist,Remote,E1453,2023-03-08,,active,65000,CC-220
+E1556,Jonas Ilan,jonas.ilan@corvane.example,965960891,1990-05-15,Operations,Operations Analyst,Tel Aviv,E1515,2020-09-26,,active,78000,CC-220
+E1557,Clara Zur,clara.zur@corvane.example,967086893,2002-06-25,Operations,Logistics Coordinator,Berlin,E1547,2025-10-24,,on_leave,109500,CC-220
+E1558,Elias Stern,elias.stern@corvane.example,999742190,1998-12-16,Operations,Procurement Specialist,Berlin,E1529,2026-09-02,,active,84000,CC-220
+E1559,Ari Weiss,ari.weiss@corvane.example,967960436,1965-03-18,Operations,Procurement Specialist,Remote,E1505,2018-11-14,,active,86500,CC-220
+E1560,Ella Quint,ella.quint@corvane.example,957514151,1964-03-14,Operations,Operations Analyst,London,E1497,2023-01-06,,active,103500,CC-220
+E1561,Noa Gold,noa.gold@corvane.example,971051289,2002-10-07,Operations,Operations Analyst,London,E1564,2024-04-11,,active,89000,CC-220
+E1562,Simon Carmi,simon.carmi@corvane.example,932048986,1983-04-03,Operations,Operations Analyst,London,E1505,2019-09-28,,active,59500,CC-220
+E1563,Avery Rosen,avery.rosen@corvane.example,903624732,1976-07-13,Operations,Procurement Specialist,Remote,E1474,2020-05-12,,active,100500,CC-220
+E1564,Daniel Haddad,daniel.haddad@corvane.example,943045237,1962-09-25,Operations,Operations Manager,London,E1544,2018-07-24,,active,84000,CC-220
+E1565,Erik Vidal,erik.vidal@corvane.example,961446994,1970-09-10,Operations,Logistics Coordinator,Berlin,E1547,2021-08-25,,active,79500,CC-220
+E1566,Sofia Yamada,sofia.yamada@corvane.example,909436214,2000-05-22,Operations,Operations Analyst,London,E1453,2026-09-01,,active,59000,CC-220
+E1567,Ravi Vance,ravi.vance@corvane.example,921558789,1973-12-06,Operations,Logistics Coordinator,Remote,E1497,2024-02-26,,active,106000,CC-220
+E1568,Oren Wolff,oren.wolff3@corvane.example,967981838,1962-05-22,Operations,Operations Analyst,Tel Aviv,E1498,2026-10-12,,active,57000,CC-220
+E1569,Amir Amar,amir.amar@corvane.example,992757104,1973-03-28,Operations,Operations Analyst,Tel Aviv,E1515,2026-04-09,,active,99000,CC-220
+E1570,Lior Jansen,lior.jansen@corvane.example,935052951,1964-08-27,Operations,Operations Analyst,Tel Aviv,E1544,2022-05-30,,active,85000,CC-220
+E1571,Alma Stern,alma.stern@corvane.example,934242470,1975-12-02,Sales,Account Executive,New York,E1688,2021-02-14,,active,135000,CC-300
+E1572,Jordan Stern,jordan.stern@corvane.example,925666174,1981-10-10,Sales,Sales Development Rep,Tel Aviv,E1585,2025-06-04,,active,120500,CC-300
+E1573,Julia Barak,julia.barak@corvane.example,992379404,1987-01-27,Sales,Account Executive,Remote,E1689,2019-03-18,,active,146500,CC-300
+E1574,Maya Peretz,maya.peretz@corvane.example,947782686,1974-09-25,Sales,Solutions Consultant,Remote,E1689,2020-10-07,,active,77500,CC-300
+E1575,Alma Torres,alma.torres@corvane.example,926733700,1999-04-07,Sales,Account Executive,New York,E1613,2021-11-16,,active,136000,CC-300
+E1576,Nadia Stern,nadia.stern@corvane.example,918684036,1991-06-22,Sales,Solutions Consultant,New York,E1626,2023-12-13,,active,142000,CC-300
+E1577,Lucia Ito,lucia.ito@corvane.example,982894354,1963-02-18,Sales,Account Executive,Tel Aviv,E1596,2020-11-10,2026-07-01,leaver,77500,CC-300
+E1578,Liam Katz,liam.katz@corvane.example,918745704,1970-02-28,Sales,Solutions Consultant,Remote,E1688,2019-08-05,,active,111500,CC-300
+E1579,Lior Rosen,lior.rosen@corvane.example,978691236,1983-07-09,Sales,Sales Development Rep,Tel Aviv,E1708,2020-06-06,,active,108000,CC-300
+E1580,Shira Mizrahi,shira.mizrahi@corvane.example,923235402,1965-11-08,Sales,Account Executive,London,E1688,2019-12-26,,active,125500,CC-300
+E1581,Talia Gold,talia.gold@corvane.example,959857608,2002-07-02,Sales,Account Executive,Remote,E1688,2020-02-23,,active,120500,CC-300
+E1582,Ruth Rahav,ruth.rahav@corvane.example,931411250,1963-08-02,Sales,Solutions Consultant,London,E1613,2020-10-28,,active,88000,CC-300
+E1583,Jakob Lund,jakob.lund@corvane.example,993376615,1981-04-15,Sales,Solutions Consultant,Tel Aviv,E1626,2019-11-13,,active,64500,CC-300
+E1584,Ravi Mizrahi,ravi.mizrahi@corvane.example,976701979,1970-02-06,Sales,Solutions Consultant,Remote,E1675,2022-01-04,,active,110000,CC-300
+E1585,Quinn Gonen,quinn.gonen@corvane.example,973650674,1993-11-25,Sales,Sales Manager,Tel Aviv,E1596,2021-01-01,,active,63500,CC-300
+E1586,Priya Barak,priya.barak@corvane.example,935720722,1963-01-27,Sales,Sales Development Rep,London,E1675,2020-01-09,,active,80500,CC-300
+E1587,Felix Elkin,felix.elkin@corvane.example,946191418,1997-05-27,Sales,Solutions Consultant,Tel Aviv,E1596,2024-01-25,,active,77000,CC-300
+E1588,Ethan Eriksen,ethan.eriksen@corvane.example,906832027,1999-06-27,Sales,Sales Development Rep,New York,E1708,2018-08-18,,active,125500,CC-300
+E1589,Julia Gonen,julia.gonen@corvane.example,964475610,1973-12-17,Sales,Solutions Consultant,London,E1705,2022-11-29,,active,127500,CC-300
+E1590,Ari Brandt,ari.brandt5@corvane.example,972182612,1969-11-16,Sales,Account Executive,Remote,E1682,2019-04-19,,active,123000,CC-300
+E1591,Simon Elkin,simon.elkin@corvane.example,986880573,1988-05-12,Sales,Solutions Consultant,Remote,E1585,2021-09-29,,active,67000,CC-300
+E1592,Elias Cohen,elias.cohen@corvane.example,983915471,1988-11-21,Sales,Sales Development Rep,Tel Aviv,E1669,2024-01-27,,active,130500,CC-300
+E1593,Samuel Lund,samuel.lund@corvane.example,916263064,1976-08-22,Sales,Account Executive,London,E1585,2022-01-24,,active,67500,CC-300
+E1594,Felix Carmi,felix.carmi@corvane.example,956922306,1972-07-25,Sales,Account Executive,London,E1585,2020-10-27,,active,77500,CC-300
+E1595,Tariq Fischer,tariq.fischer@corvane.example,978633055,1993-07-01,Sales,Account Executive,New York,E1708,2020-03-13,,active,112500,CC-300
+E1596,Theo Eriksen,theo.eriksen@corvane.example,940248248,1996-08-20,Sales,Sales Manager,London,E1585,2018-11-20,,active,76000,CC-300
+E1597,Talia Barak,talia.barak@corvane.example,905980843,1969-10-27,Sales,Account Executive,Berlin,E1585,2022-01-18,,active,133500,CC-300
+E1598,Julia Amar,julia.amar@corvane.example,977692870,1986-09-25,Sales,Account Executive,Tel Aviv,E1688,2023-10-27,,active,133500,CC-300
+E1599,Quinn Weiss,quinn.weiss@corvane.example,944709625,1971-10-14,Sales,Solutions Consultant,New York,E1626,2026-05-13,,active,139000,CC-300
+E1600,Zoe Mizrahi,zoe.mizrahi@corvane.example,965477698,1998-04-05,Sales,Solutions Consultant,Tel Aviv,E1626,2024-04-08,,active,77500,CC-300
+E1601,Kai Cohen,kai.cohen@corvane.example,924950397,1988-12-01,Sales,Account Executive,Remote,E1626,2020-11-03,,active,65000,CC-300
+E1602,Nina Dahan,nina.dahan@corvane.example,996386249,1971-05-25,Sales,Sales Development Rep,Remote,E1675,2026-04-07,,active,66000,CC-300
+E1603,Erik Gonen,erik.gonen@corvane.example,985066273,1986-03-19,Sales,Account Executive,Tel Aviv,E1682,2020-08-16,,active,63500,CC-300
+E1604,Noah Gonen,noah.gonen8@corvane.example,935545012,1986-12-01,Sales,Solutions Consultant,New York,E1613,2021-10-01,,active,87000,CC-300
+E1605,Uma Ito,uma.ito@corvane.example,993187061,1971-04-22,Sales,Account Executive,London,E1626,2019-09-29,,active,100000,CC-300
+E1606,Priya Ullman,priya.ullman@corvane.example,960659225,1974-10-12,Sales,Sales Development Rep,New York,E1675,2026-10-04,2026-11-03,leaver,100500,CC-300
+E1607,Erik Oz,erik.oz@corvane.example,995313400,1974-12-03,Sales,Account Executive,Tel Aviv,E1613,2023-07-25,,active,99500,CC-300
+E1608,Tom Gold,tom.gold@corvane.example,912146198,1978-09-25,Sales,Solutions Consultant,Berlin,E1626,2024-01-30,,active,82000,CC-300
+E1609,Samuel Lund,samuel.lund8@corvane.example,920182292,1991-11-09,Sales,Solutions Consultant,Tel Aviv,E1688,2024-11-12,,on_leave,88000,CC-300
+E1610,Avery Adler,avery.adler@corvane.example,993478098,1986-11-23,Sales,Account Executive,Tel Aviv,E1613,2024-07-09,,active,68000,CC-300
+E1611,Clara Farah,clara.farah@corvane.example,968528505,2002-08-24,Sales,Sales Development Rep,Tel Aviv,E1626,2019-11-09,,active,114000,CC-300
+E1612,Jordan Amar,jordan.amar@corvane.example,956505143,1963-08-28,Sales,Account Executive,Tel Aviv,E1675,2020-04-07,,active,108000,CC-300
+E1613,Ravi Elkin,ravi.elkin@corvane.example,970821112,2002-01-22,Sales,Sales Manager,London,E1669,2026-09-04,,active,142000,CC-300
+E1614,Vera Ullman,vera.ullman@corvane.example,924571854,1962-05-20,Sales,Sales Development Rep,Berlin,E1669,2022-12-02,,active,100000,CC-300
+E1615,Alma Jansen,alma.jansen@corvane.example,911867406,1983-08-01,Sales,Sales Development Rep,Remote,E1613,2018-12-13,,active,101500,CC-300
+E1616,Vera Levin,vera.levin@corvane.example,919906578,1988-11-28,Sales,Sales Development Rep,New York,E1682,2022-06-24,,active,96500,CC-300
+E1617,Clara Ullman,clara.ullman@corvane.example,977395946,1990-10-06,Sales,Sales Development Rep,Berlin,E1626,2021-02-06,,active,66000,CC-300
+E1618,Lucia Torres,lucia.torres@corvane.example,930306402,1991-01-18,Sales,Sales Development Rep,Remote,E1585,2021-07-08,,active,130000,CC-300
+E1619,Kai Oz,kai.oz@corvane.example,933181513,1964-03-04,Sales,Account Executive,New York,E1626,2021-01-14,,active,101500,CC-300
+E1620,Marco Carmi,marco.carmi@corvane.example,943468017,1968-07-27,Sales,Solutions Consultant,Remote,E1708,2021-11-03,,active,93000,CC-300
+E1621,Simon Okafor,simon.okafor@corvane.example,975669003,1981-05-18,Sales,Sales Development Rep,Tel Aviv,E1705,2024-03-15,,on_leave,97500,CC-300
+E1622,Jordan Haddad,jordan.haddad@corvane.example,965358617,1978-07-10,Sales,Solutions Consultant,Tel Aviv,E1669,2019-01-18,,active,116000,CC-300
+E1623,Caleb Haddad,caleb.haddad@corvane.example,951282391,1968-01-06,Sales,Solutions Consultant,New York,E1682,2019-02-12,,active,123000,CC-300
+E1624,Omar Levin,omar.levin@corvane.example,959607516,1995-02-05,Sales,Solutions Consultant,Tel Aviv,E1708,2022-05-05,,active,126500,CC-300
+E1625,Zoe Gold,zoe.gold@corvane.example,981870454,1978-09-20,Sales,Solutions Consultant,Berlin,E1626,2021-06-24,,active,100000,CC-300
+E1626,Julia Jansen,julia.jansen@corvane.example,937824704,1989-01-17,Sales,Sales Manager,Tel Aviv,E1689,2023-06-10,2026-04-29,leaver,114000,CC-300
+E1627,Wes Fischer,wes.fischer@corvane.example,985320159,1985-10-15,Sales,Account Executive,London,E1669,2026-04-13,,active,145500,CC-300
+E1628,Gal Elkin,gal.elkin@corvane.example,936308188,1990-08-15,Sales,Account Executive,New York,E1613,2021-09-06,,active,131500,CC-300
+E1629,Talia Rahav,talia.rahav@corvane.example,919231068,1995-07-07,Sales,Sales Development Rep,Remote,E1669,2022-11-15,,active,116000,CC-300
+E1630,Jordan Rahav,jordan.rahav@corvane.example,993731546,1994-04-19,Sales,Solutions Consultant,Tel Aviv,E1682,2018-11-02,,active,113500,CC-300
+E1631,Vera Dahan,vera.dahan@corvane.example,940374390,2001-04-02,Sales,Sales Development Rep,Tel Aviv,E1689,2019-07-26,,active,147000,CC-300
+E1632,Hana Jansen,hana.jansen@corvane.example,990712341,1981-08-24,Sales,Sales Development Rep,London,E1669,2024-06-26,,active,60000,CC-300
+E1633,Lior Cohen,lior.cohen@corvane.example,929446714,1996-08-09,Sales,Sales Development Rep,Tel Aviv,E1675,2024-09-14,,active,112000,CC-300
+E1634,Felix Farah,felix.farah4@corvane.example,967282112,1975-11-01,Sales,Solutions Consultant,Tel Aviv,E1669,2022-10-06,,active,133500,CC-300
+E1635,Hana Rahav,hana.rahav@corvane.example,971579768,1975-05-08,Sales,Account Executive,Tel Aviv,E1705,2021-12-15,,active,132500,CC-300
+E1636,Erik Levin,erik.levin@corvane.example,918637562,1998-12-15,Sales,Solutions Consultant,Berlin,E1675,2022-11-18,,active,64500,CC-300
+E1637,Owen Oz,owen.oz@corvane.example,911501294,2001-06-04,Sales,Sales Development Rep,New York,E1688,2019-03-27,,active,122500,CC-300
+E1638,Clara Carmi,clara.carmi@corvane.example,900714114,1978-06-14,Sales,Sales Development Rep,New York,E1596,2022-01-22,,active,136500,CC-300
+E1639,Ines Lund,ines.lund@corvane.example,946595998,2002-04-01,Sales,Account Executive,Tel Aviv,E1596,2020-06-29,,active,107500,CC-300
+E1640,Quinn Brandt,quinn.brandt@corvane.example,994541928,1976-02-03,Sales,Account Executive,Remote,E1705,2024-10-04,,active,136500,CC-300
+E1641,Tom Haddad,tom.haddad@corvane.example,917912305,1962-11-17,Sales,Account Executive,Remote,E1682,2021-08-18,,active,121000,CC-300
+E1642,Paula Duarte,paula.duarte@corvane.example,920368545,2000-01-06,Sales,Solutions Consultant,London,E1596,2025-08-02,,active,97000,CC-300
+E1643,Samuel Zur,samuel.zur@corvane.example,997787809,1971-01-14,Sales,Sales Development Rep,Tel Aviv,E1585,2026-03-15,,active,132000,CC-300
+E1644,Keren Quint,keren.quint@corvane.example,980351852,1991-09-28,Sales,Sales Development Rep,London,E1596,2020-12-11,,active,68000,CC-300
+E1645,Talia Katz,talia.katz@corvane.example,961992831,1970-07-20,Sales,Account Executive,New York,E1626,2018-03-28,,active,136500,CC-300
+E1646,Maya Zur,maya.zur@corvane.example,976145318,1992-12-03,Sales,Account Executive,Tel Aviv,E1689,2026-08-06,,active,123000,CC-300
+E1647,Oren Vance,oren.vance@corvane.example,967423849,1973-09-09,Sales,Account Executive,Remote,E1705,2022-08-18,,active,130000,CC-300
+E1648,Ravi Quint,ravi.quint@corvane.example,980981997,1989-12-21,Sales,Account Executive,London,E1669,2021-09-13,,active,91500,CC-300
+E1649,Lior Lund,lior.lund@corvane.example,904382769,1983-04-06,Sales,Sales Development Rep,Tel Aviv,E1682,2018-04-07,,active,146000,CC-300
+E1650,Lior Barak,lior.barak@corvane.example,995478930,1986-01-12,Sales,Solutions Consultant,Tel Aviv,E1669,2020-06-12,,active,129000,CC-300
+E1651,Theo Ullman,theo.ullman@corvane.example,981446008,1994-05-23,Sales,Account Executive,Tel Aviv,E1682,2024-12-14,,active,97000,CC-300
+E1652,Ethan Ullman,ethan.ullman@corvane.example,963152913,1969-05-11,Sales,Sales Development Rep,Remote,E1626,2019-02-25,,active,84000,CC-300
+E1653,Ruth Ilan,ruth.ilan@corvane.example,975623398,1992-09-14,Sales,Account Executive,Remote,E1682,2023-04-16,,active,128000,CC-300
+E1654,Caleb Nagy,caleb.nagy@corvane.example,982586018,1968-05-22,Sales,Solutions Consultant,Tel Aviv,E1626,2018-12-15,,active,100500,CC-300
+E1655,Leo Barak,leo.barak@corvane.example,901200766,1990-07-03,Sales,Sales Development Rep,Tel Aviv,E1682,2025-03-01,,active,103000,CC-300
+E1656,Kai Gold,kai.gold@corvane.example,989727045,1990-10-18,Sales,Sales Development Rep,Remote,E1689,2021-12-27,,active,120000,CC-300
+E1657,Nadia Oz,nadia.oz@corvane.example,922031240,1965-11-27,Sales,Solutions Consultant,London,E1682,2024-07-21,,active,118500,CC-300
+E1658,Quinn Quint,quinn.quint6@corvane.example,964461164,2002-03-13,Sales,Account Executive,Remote,E1689,2026-06-24,,active,136500,CC-300
+E1659,Tariq Duarte,tariq.duarte@corvane.example,965659956,2001-02-26,Sales,Sales Development Rep,London,E1626,2019-12-21,2026-12-08,leaver,62000,CC-300
+E1660,Elias Adler,elias.adler@corvane.example,925562787,1967-10-28,Sales,Account Executive,Tel Aviv,E1626,2024-01-17,,active,70500,CC-300
+E1661,Uma Gold,uma.gold@corvane.example,949309363,1969-08-01,Sales,Solutions Consultant,Berlin,E1669,2019-06-10,2025-07-06,leaver,108500,CC-300
+E1662,Jonas Rosen,jonas.rosen@corvane.example,921536959,1980-08-27,Sales,Account Executive,Tel Aviv,E1669,2026-07-19,,active,108500,CC-300
+E1663,Adam Wolff,adam.wolff@corvane.example,970242061,1968-11-25,Sales,Solutions Consultant,Tel Aviv,E1613,2022-09-25,,active,134500,CC-300
+E1664,Sofia Oz,sofia.oz@corvane.example,927568691,1987-10-23,Sales,Sales Development Rep,Remote,E1596,2024-09-23,,active,145500,CC-300
+E1665,Ruth Duarte,ruth.duarte@corvane.example,946843109,2002-04-06,Sales,Account Executive,New York,E1596,2021-03-08,,active,134000,CC-300
+E1666,Adam Adler,adam.adler@corvane.example,970061347,1994-03-21,Sales,Sales Development Rep,Tel Aviv,E1689,2024-07-18,2026-03-27,leaver,139500,CC-300
+E1667,Ella Lund,ella.lund@corvane.example,992900852,1977-06-17,Sales,Account Executive,London,E1708,2022-06-18,,active,115000,CC-300
+E1668,Avery Elkin,avery.elkin@corvane.example,955513866,1989-07-10,Sales,Sales Development Rep,Tel Aviv,E1708,2020-05-01,,active,109500,CC-300
+E1669,Leo Dahan,leo.dahan@corvane.example,921963286,1982-02-19,Sales,Sales Manager,Tel Aviv,,2026-07-02,2026-08-01,leaver,66500,CC-300
+E1670,Omar Sato,omar.sato@corvane.example,976933481,1981-06-22,Sales,Account Executive,Berlin,E1596,2021-10-12,,active,108000,CC-300
+E1671,Amir Weiss,amir.weiss@corvane.example,939707006,1966-04-21,Sales,Sales Development Rep,Tel Aviv,E1688,2021-03-26,,active,91000,CC-300
+E1672,Julia Lund,julia.lund@corvane.example,952281921,1974-12-21,Sales,Solutions Consultant,London,E1626,2024-12-05,,active,97500,CC-300
+E1673,Quinn Adler,quinn.adler@corvane.example,972836019,1975-03-10,Sales,Sales Development Rep,Remote,E1626,2024-04-23,,active,93000,CC-300
+E1674,Zoe Mendes,zoe.mendes@corvane.example,980591358,1995-04-08,Sales,Account Executive,London,E1626,2019-11-08,,active,146500,CC-300
+E1675,Liam Mizrahi,liam.mizrahi@corvane.example,924813413,1998-11-06,Sales,Sales Manager,Tel Aviv,E1689,2022-09-27,,on_leave,86000,CC-300
+E1676,Erik Rosen,erik.rosen@corvane.example,983765256,1995-01-24,Sales,Account Executive,Tel Aviv,E1669,2018-12-26,,active,125500,CC-300
+E1677,Vera Adler,vera.adler@corvane.example,968068676,1996-04-24,Sales,Solutions Consultant,Tel Aviv,E1682,2021-01-24,,active,84000,CC-300
+E1678,Daniel Gold,daniel.gold7@corvane.example,951337013,1966-05-15,Sales,Account Executive,Remote,E1613,2018-03-26,,active,111500,CC-300
+E1679,Lior Ilan,lior.ilan@corvane.example,977264605,1975-11-06,Sales,Solutions Consultant,Tel Aviv,E1613,2025-03-29,,active,112000,CC-300
+E1680,Uma Haddad,uma.haddad@corvane.example,984460345,2001-12-05,Sales,Sales Development Rep,Tel Aviv,E1669,2023-02-01,,active,93000,CC-300
+E1681,Tariq Wolff,tariq.wolff@corvane.example,917360471,2000-12-14,Sales,Account Executive,Tel Aviv,E1708,2018-05-21,2025-09-28,leaver,96500,CC-300
+E1682,Talia Haddad,talia.haddad@corvane.example,996884078,1975-12-01,Sales,Sales Manager,London,E1689,2022-06-05,,active,125500,CC-300
+E1683,Paula Torres,paula.torres@corvane.example,990439838,1978-11-14,Sales,Sales Development Rep,New York,E1675,2026-09-29,,active,123000,CC-300
+E1684,Tariq Haddad,tariq.haddad@corvane.example,951300847,2001-08-10,Sales,Sales Development Rep,London,E1682,2025-04-02,2026-01-23,leaver,99000,CC-300
+E1685,Noah Quint,noah.quint@corvane.example,902863901,1984-11-16,Sales,Sales Development Rep,London,E1682,2023-01-10,,active,141000,CC-300
+E1686,Marco Nagy,marco.nagy@corvane.example,956278857,1975-05-15,Sales,Account Executive,Tel Aviv,E1689,2024-03-03,2026-11-12,leaver,75500,CC-300
+E1687,Uma Barak,uma.barak@corvane.example,925550915,1994-03-23,Sales,Solutions Consultant,Remote,E1585,2020-03-16,,active,79500,CC-300
+E1688,Mira Peretz,mira.peretz7@corvane.example,942106584,1963-05-24,Sales,Sales Manager,Berlin,E1585,2021-01-06,,active,126000,CC-300
+E1689,Ella Holm,ella.holm@corvane.example,999943541,1968-06-13,Sales,Sales Manager,London,E1705,2022-11-16,,active,158000,CC-300
+E1690,Omar Jansen,omar.jansen@corvane.example,946280609,1969-01-20,Sales,Solutions Consultant,London,E1596,2020-12-21,,active,81500,CC-300
+E1691,Ari Barak,ari.barak@corvane.example,946985108,1997-11-22,Sales,Account Executive,Remote,E1669,2023-02-27,,active,91000,CC-300
+E1692,Sofia Ullman,sofia.ullman@corvane.example,946403607,1966-09-28,Sales,Account Executive,New York,E1689,2026-01-03,,active,119000,CC-300
+E1693,Paula Zur,paula.zur@corvane.example,902750504,1979-05-12,Sales,Solutions Consultant,London,E1675,2026-07-14,,active,105000,CC-300
+E1694,Jonas Levin,jonas.levin@corvane.example,955618020,1978-11-20,Sales,Sales Development Rep,Tel Aviv,E1626,2018-08-22,,active,91000,CC-300
+E1695,Quinn Tal,quinn.tal@corvane.example,985605328,1999-12-28,Sales,Sales Development Rep,New York,E1675,2022-02-06,,active,92000,CC-300
+E1696,Dina Ilan,dina.ilan@corvane.example,971935218,1994-09-15,Sales,Sales Development Rep,Berlin,E1708,2026-10-31,,active,81500,CC-300
+E1697,Jakob Dahan,jakob.dahan@corvane.example,921718730,1994-07-21,Sales,Sales Development Rep,Berlin,E1585,2019-11-21,,active,148000,CC-300
+E1698,Hugo Ullman,hugo.ullman@corvane.example,921203568,1971-06-12,Sales,Solutions Consultant,New York,E1689,2023-11-03,,active,118000,CC-300
+E1699,Maya Cohen,maya.cohen@corvane.example,989650478,1981-03-20,Sales,Sales Development Rep,London,E1596,2022-04-19,,active,99500,CC-300
+E1700,Maya Oz,maya.oz@corvane.example,982520330,1981-05-08,Sales,Account Executive,New York,E1596,2020-06-06,,active,128000,CC-300
+E1701,Paula Gonen,paula.gonen@corvane.example,912911435,1973-01-22,Sales,Account Executive,London,E1675,2025-09-28,,active,149000,CC-300
+E1702,Hugo Wolff,hugo.wolff@corvane.example,935061457,1985-04-05,Sales,Solutions Consultant,Tel Aviv,E1585,2019-06-20,,active,93500,CC-300
+E1703,Ethan Torres,ethan.torres@corvane.example,956742027,1963-08-12,Sales,Solutions Consultant,New York,E1669,2024-06-21,,active,140500,CC-300
+E1704,Adam Adler,adam.adler4@corvane.example,918400813,1967-03-13,Sales,Account Executive,Tel Aviv,E1585,2026-01-19,,active,130500,CC-300
+E1705,Dina Quint,dina.quint@corvane.example,911218253,1966-05-09,Sales,Sales Manager,Remote,E1669,2020-07-06,,active,134500,CC-300
+E1706,Simon Tal,simon.tal@corvane.example,944122126,1969-05-21,Sales,Account Executive,London,E1596,2024-03-31,,active,116500,CC-300
+E1707,Liam Nagy,liam.nagy3@corvane.example,946028115,2002-04-23,Sales,Sales Development Rep,New York,E1682,2021-06-21,,active,101500,CC-300
+E1708,Yara Duarte,yara.duarte@corvane.example,941026957,1987-07-14,Sales,Sales Manager,Remote,E1626,2022-09-21,,active,78000,CC-300
+E1709,Lucia Navarro,lucia.navarro@corvane.example,925900151,1999-08-14,Sales,Sales Development Rep,Berlin,E1682,2020-12-13,,active,148500,CC-300
+E1710,Kai Levin,kai.levin@corvane.example,962384004,2002-05-09,Sales,Account Executive,Berlin,E1613,2026-01-28,,active,85000,CC-300
+E1711,Caleb Rosen,caleb.rosen@corvane.example,958303430,1986-03-22,Finance,Accountant,London,E1725,2023-08-21,,active,110500,CC-400
+E1712,Keren Fischer,keren.fischer@corvane.example,946737384,1964-07-20,Finance,Accountant,London,E1748,2024-03-27,2026-11-13,leaver,144000,CC-400
+E1713,Lucia Ilan,lucia.ilan@corvane.example,967198680,1965-01-23,Finance,Payments Specialist,Tel Aviv,E1732,2019-03-03,,active,129000,CC-400
+E1714,Jordan Farah,jordan.farah@corvane.example,997551833,1968-03-04,Finance,Accountant,New York,E1715,2019-08-04,,active,127500,CC-400
+E1715,Dina Tal,dina.tal@corvane.example,926641531,1972-07-26,Finance,Controller,Berlin,E1732,2026-03-07,,active,72000,CC-400
+E1716,Zoe Sato,zoe.sato@corvane.example,948595293,1998-10-05,Finance,Financial Analyst,Remote,E1748,2022-09-10,,active,113500,CC-400
+E1717,Avery Duarte,avery.duarte@corvane.example,921913968,1963-03-20,Finance,Accountant,Tel Aviv,E1726,2020-06-25,,active,92000,CC-400
+E1718,Vera Vidal,vera.vidal@corvane.example,914816467,1981-04-25,Finance,Payments Specialist,Tel Aviv,E1715,2018-11-24,,active,71000,CC-400
+E1719,Tariq Oz,tariq.oz@corvane.example,917156689,1992-09-12,Finance,Payments Specialist,Tel Aviv,E1715,2024-09-12,,active,87000,CC-400
+E1720,Nina Jansen,nina.jansen@corvane.example,935634303,1986-01-04,Finance,Financial Analyst,Tel Aviv,E1726,2018-07-05,,active,95500,CC-400
+E1721,Marco Ito,marco.ito@corvane.example,924256753,1999-03-21,Finance,Payments Specialist,Tel Aviv,E1725,2024-10-04,,active,101500,CC-400
+E1722,Ines Brandt,ines.brandt@corvane.example,939074050,1973-01-21,Finance,Accountant,London,E1732,2018-12-24,,active,121500,CC-400
+E1723,Caleb Ito,caleb.ito@corvane.example,942573650,1962-03-10,Finance,Accountant,Berlin,E1748,2024-08-01,,active,82500,CC-400
+E1724,Zoe Mizrahi,zoe.mizrahi8@corvane.example,946303260,1990-12-15,Finance,Accountant,London,E1725,2026-04-16,,active,148500,CC-400
+E1725,Shira Carmi,shira.carmi@corvane.example,916943947,2001-06-11,Finance,Controller,New York,E1715,2018-12-31,,active,125000,CC-400
+E1726,Noa Quint,noa.quint@corvane.example,926114901,1970-09-10,Finance,Controller,Tel Aviv,E1748,2018-11-15,,active,125500,CC-400
+E1727,Yara Weiss,yara.weiss@corvane.example,950668566,1998-08-09,Finance,Financial Analyst,Tel Aviv,E1732,2025-03-29,,active,97000,CC-400
+E1728,Alma Oz,alma.oz@corvane.example,957573900,1985-04-09,Finance,Payments Specialist,Tel Aviv,E1732,2023-07-12,,active,86500,CC-400
+E1729,Gal Fischer,gal.fischer@corvane.example,988914461,1981-02-09,Finance,Accountant,London,E1726,2023-09-11,,active,153000,CC-400
+E1730,Hana Elkin,hana.elkin@corvane.example,909848020,1981-01-14,Finance,Financial Analyst,London,E1725,2023-11-14,,active,126000,CC-400
+E1731,Paula Oz,paula.oz@corvane.example,943419853,1999-03-14,Finance,Accountant,Remote,E1726,2026-02-05,,active,89500,CC-400
+E1732,Julia Peretz,julia.peretz@corvane.example,961114329,1972-03-09,Finance,Controller,New York,E1726,2020-01-16,,active,162000,CC-400
+E1733,Noa Gonen,noa.gonen@corvane.example,949090765,1977-06-15,Finance,Payments Specialist,London,E1726,2022-01-05,,active,107500,CC-400
+E1734,Nina Ilan,nina.ilan@corvane.example,964846885,1991-01-14,Finance,Payments Specialist,Berlin,E1725,2022-08-02,,active,107500,CC-400
+E1735,Ines Cohen,ines.cohen@corvane.example,933380404,1970-11-27,Finance,Payments Specialist,Tel Aviv,E1732,2023-08-28,2026-09-27,leaver,129000,CC-400
+E1736,Amir Gonen,amir.gonen@corvane.example,908657513,1985-08-04,Finance,Financial Analyst,New York,E1715,2024-01-29,2026-10-18,leaver,87000,CC-400
+E1737,Avery Lund,avery.lund@corvane.example,958218562,1999-09-08,Finance,Financial Analyst,Tel Aviv,E1732,2019-04-18,,active,101500,CC-400
+E1738,Hugo Quint,hugo.quint@corvane.example,957719784,1975-12-04,Finance,Accountant,Berlin,E1726,2026-05-17,,active,83500,CC-400
+E1739,Vera Stern,vera.stern@corvane.example,991431446,1967-08-10,Finance,Financial Analyst,Berlin,E1725,2025-10-17,2025-11-16,leaver,94500,CC-400
+E1740,Leo Adler,leo.adler@corvane.example,964899587,1995-06-06,Finance,Accountant,London,E1726,2022-05-10,,active,106000,CC-400
+E1741,Tom Fischer,tom.fischer@corvane.example,973758147,1975-07-04,Finance,Payments Specialist,New York,E1715,2025-10-24,2026-04-02,leaver,141500,CC-400
+E1742,Dina Holm,dina.holm@corvane.example,957121411,1970-03-09,Finance,Accountant,London,E1726,2025-07-28,,active,123000,CC-400
+E1743,Daniel Nagy,daniel.nagy@corvane.example,964176226,1990-05-24,Finance,Accountant,New York,E1725,2020-07-13,,active,125500,CC-400
+E1744,Erik Weiss,erik.weiss@corvane.example,920929833,2002-05-08,Finance,Payments Specialist,Berlin,E1748,2026-10-29,,active,82500,CC-400
+E1745,Simon Amar,simon.amar@corvane.example,915231344,1977-09-13,Finance,Accountant,Berlin,E1715,2021-09-05,,on_leave,94000,CC-400
+E1746,Talia Vance,talia.vance@corvane.example,962854295,1981-11-22,Finance,Accountant,New York,E1725,2018-03-31,,active,92000,CC-400
+E1747,Ethan Rahav,ethan.rahav@corvane.example,921012142,1969-12-04,Finance,Financial Analyst,Tel Aviv,E1726,2026-11-03,,active,111000,CC-400
+E1748,Oren Dahan,oren.dahan@corvane.example,928681170,1966-01-06,Finance,Controller,Tel Aviv,,2019-05-16,,active,171000,CC-400
+E1749,Samuel Duarte,samuel.duarte@corvane.example,923945091,1992-05-07,Finance,Accountant,Berlin,E1726,2020-12-19,2026-05-11,leaver,153500,CC-400
+E1750,Maya Jansen,maya.jansen@corvane.example,909948770,2002-12-17,Finance,Financial Analyst,Tel Aviv,E1732,2024-02-01,,active,99000,CC-400
+E1751,Ethan Oz,ethan.oz@corvane.example,921700555,1993-12-04,Finance,Accountant,Tel Aviv,E1748,2025-07-06,,active,86000,CC-400
+E1752,Maya Carmi,maya.carmi@corvane.example,941004574,1963-08-03,Finance,Payments Specialist,Tel Aviv,E1732,2023-10-01,,active,83000,CC-400
+E1753,Ivy Zur,ivy.zur@corvane.example,965469893,1974-05-17,Finance,Accountant,London,E1715,2023-11-11,,active,111000,CC-400
+E1754,Elias Dahan,elias.dahan@corvane.example,997235239,1996-10-05,Finance,Accountant,London,E1748,2024-08-11,,active,77500,CC-400
+E1755,Jordan Okafor,jordan.okafor@corvane.example,981698418,1979-06-20,Finance,Financial Analyst,Tel Aviv,E1732,2026-04-04,,active,108500,CC-400
+E1756,Yara Yamada,yara.yamada@corvane.example,959891920,1975-11-14,Finance,Payments Specialist,New York,E1732,2023-08-23,,active,125000,CC-400
+E1757,Adam Jansen,adam.jansen@corvane.example,922582770,1983-10-16,Finance,Accountant,Tel Aviv,E1732,2021-03-07,,active,114500,CC-400
+E1758,Lena Zur,lena.zur@corvane.example,931572093,1972-03-21,Finance,Financial Analyst,Tel Aviv,E1715,2021-09-29,,active,115500,CC-400
+E1759,Shira Stern,shira.stern@corvane.example,905458105,1978-08-11,Finance,Payments Specialist,Remote,E1732,2026-10-17,,active,93000,CC-400
+E1760,Daniel Pinto,daniel.pinto3@corvane.example,958391609,1980-03-14,Finance,Payments Specialist,London,E1726,2025-03-13,,active,155500,CC-400
+E1761,Uma Oz,uma.oz@corvane.example,998337638,1982-07-18,Finance,Payments Specialist,Remote,E1715,2019-01-06,,active,88500,CC-400
+E1762,Bea Torres,bea.torres@corvane.example,942357963,1984-02-11,Finance,Accountant,New York,E1725,2018-03-15,,active,77500,CC-400
+E1763,Oren Carmi,oren.carmi@corvane.example,974121253,1966-04-08,Finance,Accountant,Remote,E1726,2022-04-18,,active,142500,CC-400
+E1764,Tom Pinto,tom.pinto@corvane.example,957396864,1965-10-03,Finance,Accountant,London,E1732,2021-12-15,,active,132500,CC-400
+E1765,Marco Ito,marco.ito9@corvane.example,951902808,1966-11-08,Finance,Financial Analyst,London,E1726,2023-02-25,,active,71500,CC-400
+E1766,Noa Lund,noa.lund@corvane.example,996785572,1974-08-08,Finance,Accountant,New York,E1715,2026-06-08,,active,154000,CC-400
+E1767,Lior Holm,lior.holm@corvane.example,904266913,1978-10-17,Finance,Accountant,London,E1726,2021-03-22,,active,110500,CC-400
+E1768,Hugo Farah,hugo.farah@corvane.example,963204854,1999-07-09,Finance,Accountant,Remote,E1715,2020-04-04,2026-05-30,leaver,126000,CC-400
+E1769,Kai Wolff,kai.wolff@corvane.example,925659245,1989-06-21,Finance,Payments Specialist,Tel Aviv,E1725,2024-09-20,,active,91500,CC-400
+E1770,Avery Zur,avery.zur@corvane.example,985014059,1964-06-06,Finance,Financial Analyst,London,E1715,2025-09-27,,active,138000,CC-400
+E1771,Marco Gonen,marco.gonen@corvane.example,941016263,1997-12-24,Finance,Payments Specialist,Tel Aviv,E1732,2025-08-15,2025-11-13,leaver,72500,CC-400
+E1772,Ines Ullman,ines.ullman@corvane.example,981639461,1965-02-25,Finance,Payments Specialist,New York,E1732,2019-09-09,,active,90000,CC-400
+E1773,Erik Haddad,erik.haddad@corvane.example,916436777,1993-10-04,Finance,Accountant,Remote,E1748,2021-11-10,,active,91500,CC-400
+E1774,Kai Lund,kai.lund@corvane.example,946822475,1994-02-19,Finance,Accountant,Remote,E1748,2026-10-11,,active,102000,CC-400
+E1775,Yara Mizrahi,yara.mizrahi@corvane.example,993769918,1966-11-07,Finance,Accountant,Remote,E1726,2021-01-22,,on_leave,110000,CC-400
+E1776,Caleb Farah,caleb.farah3@corvane.example,964301568,1967-09-23,Finance,Accountant,Tel Aviv,E1715,2026-08-28,,active,75500,CC-400
+E1777,Rina Haddad,rina.haddad@corvane.example,911831469,1988-12-13,Finance,Accountant,Remote,E1732,2021-09-30,,active,82500,CC-400
+E1778,Amir Mendes,amir.mendes@corvane.example,970439055,2001-08-23,Finance,Financial Analyst,Berlin,E1726,2023-04-03,,active,107000,CC-400
+E1779,Theo Jansen,theo.jansen@corvane.example,914471065,1971-01-01,Finance,Payments Specialist,Berlin,E1726,2018-03-17,,active,128000,CC-400
+E1780,Vera Cohen,vera.cohen@corvane.example,997826250,2002-08-13,Finance,Accountant,London,E1726,2024-10-19,,active,124000,CC-400
+E1781,Jakob Pinto,jakob.pinto@corvane.example,940652985,1975-11-27,Marketing,Marketing Specialist,Berlin,E1842,2018-03-13,,active,71500,CC-310
+E1782,Keren Barak,keren.barak5@corvane.example,908689136,1968-05-10,Marketing,Marketing Specialist,Tel Aviv,E1821,2021-05-17,,on_leave,116000,CC-310
+E1783,Julia Torres,julia.torres@corvane.example,907309538,1981-11-05,Marketing,Growth Analyst,Remote,E1816,2019-06-22,,active,127000,CC-310
+E1784,Owen Nagy,owen.nagy@corvane.example,930205794,1984-10-09,Marketing,Growth Analyst,Tel Aviv,E1842,2019-12-29,,active,129500,CC-310
+E1785,Ari Vance,ari.vance@corvane.example,947505947,1982-05-23,Marketing,Marketing Specialist,London,E1842,2025-06-22,,active,86500,CC-310
+E1786,Jonas Dahan,jonas.dahan@corvane.example,956586846,1981-06-27,Marketing,Growth Analyst,Tel Aviv,E1818,2022-10-17,,active,109000,CC-310
+E1787,Jakob Brandt,jakob.brandt@corvane.example,958722159,1992-01-03,Marketing,Marketing Specialist,London,E1801,2022-06-19,,active,120500,CC-310
+E1788,Owen Weiss,owen.weiss@corvane.example,969083633,1968-11-26,Marketing,Marketing Specialist,Berlin,E1818,2024-07-27,,active,125500,CC-310
+E1789,Yara Mendes,yara.mendes@corvane.example,940643042,1999-07-21,Marketing,Marketing Specialist,London,E1801,2021-07-05,2025-12-05,leaver,72500,CC-310
+E1790,Ruth Cohen,ruth.cohen@corvane.example,998765697,1987-05-19,Marketing,Marketing Specialist,Remote,E1828,2024-12-15,,active,69000,CC-310
+E1791,Rina Eriksen,rina.eriksen@corvane.example,997973326,1997-12-15,Marketing,Marketing Specialist,Tel Aviv,E1842,2025-10-10,,active,99500,CC-310
+E1792,Jonas Oz,jonas.oz@corvane.example,994915734,1986-05-21,Marketing,Marketing Specialist,Berlin,E1821,2025-09-14,,active,129000,CC-310
+E1793,Sofia Vance,sofia.vance@corvane.example,940829906,1994-02-16,Marketing,Growth Analyst,Berlin,E1821,2025-08-02,,active,72000,CC-310
+E1794,Yara Oz,yara.oz@corvane.example,979297959,1966-12-23,Marketing,Marketing Specialist,Berlin,E1805,2026-07-15,,active,120500,CC-310
+E1795,Erik Dahan,erik.dahan@corvane.example,944565597,1992-11-06,Marketing,Marketing Specialist,Tel Aviv,E1801,2019-01-05,,active,103500,CC-310
+E1796,Clara Sato,clara.sato@corvane.example,932742349,1996-05-01,Marketing,Marketing Specialist,Tel Aviv,E1834,2021-12-17,,on_leave,126000,CC-310
+E1797,Ella Cohen,ella.cohen@corvane.example,927538843,1980-11-04,Marketing,Marketing Specialist,New York,E1842,2021-03-15,2025-08-10,leaver,73000,CC-310
+E1798,Priya Elkin,priya.elkin@corvane.example,919285155,1997-09-17,Marketing,Marketing Specialist,Tel Aviv,E1828,2021-12-28,,active,80000,CC-310
+E1799,Oren Barak,oren.barak@corvane.example,989774518,1992-05-06,Marketing,Growth Analyst,New York,E1801,2022-09-25,,active,111000,CC-310
+E1800,Zoe Wolff,zoe.wolff3@corvane.example,996648903,1999-11-18,Marketing,Marketing Specialist,Tel Aviv,E1801,2018-09-01,,active,106000,CC-310
+E1801,Noa Vidal,noa.vidal@corvane.example,969359603,1973-07-04,Marketing,Content Lead,Berlin,E1842,2022-07-08,,active,125000,CC-310
+E1802,Hugo Okafor,hugo.okafor@corvane.example,996991535,1965-06-25,Marketing,Growth Analyst,Berlin,E1821,2023-08-27,,active,103000,CC-310
+E1803,Quinn Holm,quinn.holm@corvane.example,965567217,1988-06-12,Marketing,Growth Analyst,New York,E1801,2019-06-01,,active,69500,CC-310
+E1804,Alma Sato,alma.sato@corvane.example,922531934,1967-05-26,Marketing,Growth Analyst,Tel Aviv,E1818,2025-12-18,2026-01-17,leaver,69000,CC-310
+E1805,Ella Amar,ella.amar@corvane.example,961512670,1988-07-05,Marketing,Content Lead,Tel Aviv,E1807,2024-04-11,,active,102500,CC-310
+E1806,Oren Rosen,oren.rosen@corvane.example,900538281,1962-02-22,Marketing,Marketing Specialist,Tel Aviv,E1843,2024-07-30,,active,123000,CC-310
+E1807,Theo Elkin,theo.elkin@corvane.example,910742634,1981-01-15,Marketing,Marketing Manager,London,E1821,2020-12-22,,active,78500,CC-310
+E1808,Jakob Eriksen,jakob.eriksen@corvane.example,938680600,1979-05-25,Marketing,Marketing Specialist,New York,E1801,2018-04-30,,active,104500,CC-310
+E1809,Tariq Vidal,tariq.vidal@corvane.example,943699074,1965-08-19,Marketing,Marketing Specialist,Remote,E1841,2022-06-02,,active,98000,CC-310
+E1810,Tariq Levin,tariq.levin@corvane.example,944468289,1984-06-04,Marketing,Marketing Specialist,Remote,E1801,2018-06-01,,active,101500,CC-310
+E1811,Daniel Mizrahi,daniel.mizrahi@corvane.example,910495720,1993-08-13,Marketing,Growth Analyst,Tel Aviv,E1828,2026-09-03,,active,127500,CC-310
+E1812,Nina Farah,nina.farah@corvane.example,994707180,1990-09-20,Marketing,Growth Analyst,Berlin,E1801,2022-12-03,,active,77000,CC-310
+E1813,Mira Holm,mira.holm@corvane.example,972200935,1993-02-15,Marketing,Marketing Specialist,New York,E1828,2020-02-03,,active,104000,CC-310
+E1814,Lena Barak,lena.barak@corvane.example,971206453,1997-03-05,Marketing,Growth Analyst,London,E1818,2019-03-31,,active,112500,CC-310
+E1815,Nina Rosen,nina.rosen@corvane.example,978051886,1968-07-02,Marketing,Marketing Specialist,Tel Aviv,E1841,2018-06-27,,active,109000,CC-310
+E1816,Samuel Okafor,samuel.okafor@corvane.example,995191061,1988-12-11,Marketing,Marketing Manager,Tel Aviv,E1801,2024-05-02,,active,135500,CC-310
+E1817,Lena Wolff,lena.wolff@corvane.example,978264570,1977-03-22,Marketing,Growth Analyst,Remote,E1828,2019-12-08,,active,118000,CC-310
+E1818,Marco Holm,marco.holm@corvane.example,964813232,1998-05-03,Marketing,Marketing Manager,Berlin,E1805,2022-06-28,,active,79000,CC-310
+E1819,Daniel Ito,daniel.ito@corvane.example,988702221,1969-08-18,Marketing,Marketing Specialist,New York,E1805,2023-11-16,,active,98500,CC-310
+E1820,Priya Gold,priya.gold@corvane.example,995130044,1992-12-06,Marketing,Growth Analyst,Remote,E1834,2019-09-20,,on_leave,80500,CC-310
+E1821,Daniel Kessler,daniel.kessler@corvane.example,977373695,1995-04-11,Marketing,Marketing Manager,Berlin,E1834,2020-11-28,,active,126000,CC-310
+E1822,Theo Dahan,theo.dahan@corvane.example,976425959,1994-09-10,Marketing,Marketing Specialist,Tel Aviv,E1834,2021-01-12,,active,73500,CC-310
+E1823,Owen Barak,owen.barak@corvane.example,978569960,1967-07-25,Marketing,Marketing Specialist,Berlin,E1816,2022-12-23,,active,63000,CC-310
+E1824,Ruth Eriksen,ruth.eriksen@corvane.example,970394128,1981-01-08,Marketing,Growth Analyst,Berlin,E1818,2023-01-08,,active,110500,CC-310
+E1825,Maya Haddad,maya.haddad@corvane.example,916838238,1966-03-02,Marketing,Marketing Specialist,Remote,E1818,2021-06-28,,active,78500,CC-310
+E1826,Owen Okafor,owen.okafor@corvane.example,958589962,1966-05-11,Marketing,Marketing Specialist,Tel Aviv,E1834,2021-11-15,,on_leave,96500,CC-310
+E1827,Uma Farah,uma.farah@corvane.example,912908548,1999-12-11,Marketing,Marketing Specialist,Berlin,E1842,2021-09-21,,active,87000,CC-310
+E1828,Vera Gold,vera.gold@corvane.example,934048125,1998-12-26,Marketing,Content Lead,Tel Aviv,E1801,2024-09-28,,active,133500,CC-310
+E1829,Hugo Gold,hugo.gold@corvane.example,920805264,2002-05-08,Marketing,Growth Analyst,Tel Aviv,E1801,2019-07-31,,active,123500,CC-310
+E1830,Oren Gonen,oren.gonen@corvane.example,964730485,1990-12-27,Marketing,Growth Analyst,New York,E1843,2026-06-12,,active,84000,CC-310
+E1831,Dina Rahav,dina.rahav@corvane.example,914223326,1968-03-17,Marketing,Marketing Specialist,Tel Aviv,E1834,2026-09-30,,active,63000,CC-310
+E1832,Keren Jansen,keren.jansen@corvane.example,968283077,1981-11-05,Marketing,Growth Analyst,Tel Aviv,E1834,2022-04-21,,active,106000,CC-310
+E1833,Ivy Ullman,ivy.ullman@corvane.example,950688093,2000-11-16,Marketing,Growth Analyst,London,E1834,2023-12-15,,active,119000,CC-310
+E1834,Paula Torres,paula.torres9@corvane.example,997426820,1963-01-14,Marketing,Content Lead,Tel Aviv,E1828,2020-08-26,2026-03-31,leaver,73000,CC-310
+E1835,Jonas Quint,jonas.quint@corvane.example,983016585,1994-03-28,Marketing,Growth Analyst,London,E1841,2021-11-07,2026-08-29,leaver,102000,CC-310
+E1836,Avery Nagy,avery.nagy@corvane.example,933508145,1993-10-03,Marketing,Marketing Specialist,Tel Aviv,E1843,2020-12-27,,active,92500,CC-310
+E1837,Hana Fischer,hana.fischer@corvane.example,903055952,1982-02-04,Marketing,Marketing Specialist,Tel Aviv,E1841,2019-04-11,,active,72500,CC-310
+E1838,Hana Rahav,hana.rahav2@corvane.example,931027437,1988-11-17,Marketing,Marketing Specialist,Tel Aviv,E1807,2021-09-21,,active,91000,CC-310
+E1839,Noa Ito,noa.ito@corvane.example,997806872,1998-10-14,Marketing,Marketing Specialist,New York,E1818,2018-07-03,,active,61000,CC-310
+E1840,Ruth Holm,ruth.holm4@corvane.example,986334332,1979-03-27,Marketing,Growth Analyst,Berlin,E1842,2023-04-28,,active,95000,CC-310
+E1841,Vera Nagy,vera.nagy@corvane.example,948298047,1999-10-09,Marketing,Marketing Manager,Tel Aviv,E1834,2019-12-14,,active,108500,CC-310
+E1842,Omar Lund,omar.lund@corvane.example,933312886,1974-12-09,Marketing,Marketing Manager,Tel Aviv,,2024-10-18,,active,115000,CC-310
+E1843,Dina Stern,dina.stern@corvane.example,931867923,1973-04-15,Marketing,Marketing Manager,Remote,,2025-12-21,,active,69500,CC-310
+E1844,Hana Stern,hana.stern@corvane.example,983353822,1966-04-02,Marketing,Marketing Specialist,New York,E1805,2022-01-14,,active,86000,CC-310
+E1845,Gal Amar,gal.amar@corvane.example,968744292,1999-03-10,Marketing,Marketing Specialist,Tel Aviv,E1834,2023-04-17,,active,80500,CC-310
+E1846,Oren Mendes,oren.mendes@corvane.example,961377447,1982-03-11,Marketing,Marketing Specialist,New York,E1801,2023-12-11,,active,63500,CC-310
+E1847,Alma Zur,alma.zur@corvane.example,920748100,1989-02-06,Marketing,Marketing Specialist,Remote,E1807,2022-10-17,,active,81000,CC-310
+E1848,Dina Carmi,dina.carmi@corvane.example,963507397,1987-02-14,Marketing,Growth Analyst,New York,E1801,2018-07-21,,active,78500,CC-310
+E1849,Nadia Kessler,nadia.kessler@corvane.example,976447615,1975-03-10,Marketing,Growth Analyst,Remote,E1816,2026-07-06,,active,78000,CC-310
+E1850,Daniel Sato,daniel.sato@corvane.example,953446150,1967-09-16,Marketing,Marketing Specialist,New York,E1807,2019-08-01,,active,116500,CC-310
+E1851,Wes Ilan,wes.ilan@corvane.example,928926880,1991-03-09,IT,IT Administrator,Tel Aviv,E1869,2018-12-27,,active,94000,CC-110
+E1852,Jakob Adler,jakob.adler@corvane.example,992961060,1988-07-27,IT,Systems Engineer,London,E1881,2021-05-09,,active,113000,CC-110
+E1853,Priya Haddad,priya.haddad@corvane.example,971790415,1982-05-10,IT,Systems Engineer,Berlin,E1909,2023-04-01,,active,108500,CC-110
+E1854,Gal Stern,gal.stern@corvane.example,961941747,1971-02-17,IT,Service Desk Analyst,New York,E1869,2020-01-22,,active,121000,CC-110
+E1855,Alma Dahan,alma.dahan@corvane.example,943798314,1997-08-18,IT,IT Administrator,Remote,E1909,2024-08-06,,active,108000,CC-110
+E1856,Leo Eriksen,leo.eriksen@corvane.example,999238157,1983-11-19,IT,IT Administrator,Berlin,E1870,2021-05-09,,active,91000,CC-110
+E1857,Noah Yamada,noah.yamada@corvane.example,986316032,1963-07-20,IT,Systems Engineer,London,E1877,2019-07-14,,active,139500,CC-110
+E1858,Priya Rahav,priya.rahav@corvane.example,937484392,1981-05-19,IT,Service Desk Analyst,London,E1881,2019-02-16,,active,109000,CC-110
+E1859,Felix Levin,felix.levin@corvane.example,902772524,1988-07-04,IT,Service Desk Analyst,Tel Aviv,E1869,2021-06-22,,active,72500,CC-110
+E1860,Elias Nagy,elias.nagy@corvane.example,948083225,1963-05-28,IT,IT Manager,Berlin,E1901,2021-12-22,,active,143000,CC-110
+E1861,Tom Amar,tom.amar@corvane.example,913537171,1988-02-25,IT,IT Administrator,Remote,E1901,2022-07-02,,active,80500,CC-110
+E1862,Marco Gold,marco.gold@corvane.example,967437211,1987-02-26,IT,IT Administrator,New York,E1877,2021-03-23,,active,91500,CC-110
+E1863,Dina Cohen,dina.cohen@corvane.example,944387661,1996-08-14,IT,IT Administrator,London,E1870,2019-05-08,,active,139000,CC-110
+E1864,Maya Gold,maya.gold@corvane.example,966383879,1993-04-10,IT,IT Administrator,Tel Aviv,E1901,2019-01-21,2026-05-29,leaver,117000,CC-110
+E1865,Ari Nagy,ari.nagy@corvane.example,933653495,1963-10-12,IT,IT Administrator,Tel Aviv,E1881,2018-12-15,,active,74500,CC-110
+E1866,Noa Stern,noa.stern@corvane.example,927596296,1985-03-25,IT,Systems Engineer,Tel Aviv,E1881,2020-08-31,,active,68000,CC-110
+E1867,Jakob Mizrahi,jakob.mizrahi@corvane.example,946392560,1992-09-15,IT,IT Administrator,London,E1888,2022-04-09,,active,66000,CC-110
+E1868,Amir Ullman,amir.ullman@corvane.example,919588582,1995-08-14,IT,IT Administrator,New York,E1888,2019-04-30,,active,111000,CC-110
+E1869,Yara Tal,yara.tal@corvane.example,941070781,1976-07-11,IT,IT Manager,Tel Aviv,E1909,2025-03-26,,active,118000,CC-110
+E1870,Julia Dahan,julia.dahan@corvane.example,910978246,1966-01-21,IT,IT Manager,London,E1877,2024-01-19,,active,126500,CC-110
+E1871,Talia Jansen,talia.jansen@corvane.example,938165198,2001-12-23,IT,Systems Engineer,Tel Aviv,E1870,2020-02-24,,active,78000,CC-110
+E1872,Lucia Kessler,lucia.kessler@corvane.example,923844377,1962-11-16,IT,Systems Engineer,Remote,E1877,2024-11-27,,active,139500,CC-110
+E1873,Simon Mizrahi,simon.mizrahi@corvane.example,931697650,1980-03-22,IT,IT Administrator,Berlin,E1881,2019-06-08,,active,86500,CC-110
+E1874,Ravi Sato,ravi.sato@corvane.example,984377119,1963-01-04,IT,IT Administrator,London,E1877,2019-12-09,,active,125500,CC-110
+E1875,Quinn Levin,quinn.levin@corvane.example,926709361,1994-04-18,IT,Systems Engineer,Berlin,E1860,2019-12-09,,active,91000,CC-110
+E1876,Ravi Brandt,ravi.brandt@corvane.example,977941277,1962-08-23,IT,Service Desk Analyst,Berlin,E1881,2026-06-02,,active,84000,CC-110
+E1877,Omar Cohen,omar.cohen@corvane.example,908833254,1974-08-08,IT,IT Manager,Tel Aviv,E1881,2018-03-22,,active,130500,CC-110
+E1878,Ivy Holm,ivy.holm@corvane.example,951679356,1991-03-11,IT,Systems Engineer,Berlin,E1870,2021-09-05,,active,104500,CC-110
+E1879,Talia Cohen,talia.cohen@corvane.example,968169441,1975-01-24,IT,Systems Engineer,New York,E1870,2022-06-14,,active,129000,CC-110
+E1880,Alma Barak,alma.barak@corvane.example,998265292,1980-12-20,IT,IT Administrator,Tel Aviv,E1869,2026-06-26,,active,108500,CC-110
+E1881,Julia Navarro,julia.navarro4@corvane.example,919974907,1995-11-19,IT,IT Manager,Tel Aviv,E1901,2025-05-03,,active,92500,CC-110
+E1882,Lucia Brandt,lucia.brandt@corvane.example,984462812,1989-04-01,IT,IT Administrator,Tel Aviv,E1869,2019-05-23,,active,89000,CC-110
+E1883,Wes Adler,wes.adler@corvane.example,999054984,1971-12-06,IT,IT Administrator,Tel Aviv,E1888,2019-09-17,,active,125500,CC-110
+E1884,Ruth Jansen,ruth.jansen@corvane.example,983849571,1991-01-09,IT,Systems Engineer,New York,E1860,2024-11-05,,active,133000,CC-110
+E1885,Lucia Tal,lucia.tal@corvane.example,906220884,1997-02-05,IT,Service Desk Analyst,Tel Aviv,E1909,2024-11-10,,active,68000,CC-110
+E1886,Paula Rahav,paula.rahav4@corvane.example,985375666,1969-06-18,IT,Service Desk Analyst,Tel Aviv,E1888,2023-11-15,,active,75500,CC-110
+E1887,Omar Mizrahi,omar.mizrahi@corvane.example,901780288,1973-11-23,IT,Service Desk Analyst,London,E1881,2018-11-14,,active,134500,CC-110
+E1888,Alma Amar,alma.amar@corvane.example,921614392,1962-10-02,IT,IT Manager,London,E1877,2019-03-05,,active,109500,CC-110
+E1889,Daniel Duarte,daniel.duarte@corvane.example,944373240,1990-07-09,IT,IT Administrator,Tel Aviv,E1901,2025-06-24,,active,73000,CC-110
+E1890,Theo Peretz,theo.peretz@corvane.example,942401316,1976-11-09,IT,IT Administrator,Tel Aviv,E1881,2018-07-24,,active,128000,CC-110
+E1891,Simon Jansen,simon.jansen@corvane.example,981852544,1982-07-12,IT,Service Desk Analyst,Tel Aviv,E1869,2019-11-27,2026-03-03,leaver,93500,CC-110
+E1892,Adam Eriksen,adam.eriksen@corvane.example,913739280,1975-10-09,IT,IT Administrator,London,E1881,2024-11-25,,active,92000,CC-110
+E1893,Mira Rosen,mira.rosen@corvane.example,966624082,1982-05-18,IT,Systems Engineer,Tel Aviv,E1877,2024-04-30,,active,77500,CC-110
+E1894,Daniel Carmi,daniel.carmi@corvane.example,942642018,1977-08-28,IT,IT Administrator,Remote,E1881,2018-05-30,,active,85500,CC-110
+E1895,Lucia Kessler,lucia.kessler8@corvane.example,956963110,1965-12-12,IT,Service Desk Analyst,Remote,E1860,2021-04-11,,active,138000,CC-110
+E1896,Zoe Oz,zoe.oz@corvane.example,953532090,1986-05-10,IT,IT Administrator,Berlin,E1888,2018-10-09,,active,132000,CC-110
+E1897,Paula Dahan,paula.dahan@corvane.example,998799316,1976-01-10,IT,IT Administrator,Tel Aviv,E1869,2023-10-21,,active,80500,CC-110
+E1898,Omar Zur,omar.zur@corvane.example,951525500,1986-10-19,IT,Service Desk Analyst,Tel Aviv,E1870,2024-01-04,,active,92500,CC-110
+E1899,Lena Carmi,lena.carmi@corvane.example,905793147,1981-05-01,IT,Systems Engineer,Berlin,E1869,2019-09-20,,active,100500,CC-110
+E1900,Rina Peretz,rina.peretz@corvane.example,969722370,1990-03-16,IT,Service Desk Analyst,New York,E1901,2023-05-22,,active,115500,CC-110
+E1901,Bea Fischer,bea.fischer@corvane.example,926129578,1987-08-14,IT,IT Manager,Berlin,E1881,2024-03-07,,active,74500,CC-110
+E1902,Amir Elkin,amir.elkin@corvane.example,982329559,1964-03-03,IT,Service Desk Analyst,New York,E1909,2024-10-19,,active,99500,CC-110
+E1903,Quinn Haddad,quinn.haddad@corvane.example,955113063,1979-10-20,IT,Systems Engineer,Berlin,E1888,2023-01-08,,active,74000,CC-110
+E1904,Paula Kessler,paula.kessler@corvane.example,974227696,1994-01-19,IT,IT Administrator,London,E1870,2024-01-19,,active,131000,CC-110
+E1905,Tariq Jansen,tariq.jansen@corvane.example,957379605,1976-04-25,IT,Service Desk Analyst,New York,E1860,2018-12-14,,active,117000,CC-110
+E1906,Wes Holm,wes.holm@corvane.example,916680788,1972-03-08,IT,Service Desk Analyst,New York,E1870,2021-11-20,,active,116000,CC-110
+E1907,Julia Katz,julia.katz@corvane.example,940491350,1969-08-22,IT,Service Desk Analyst,Remote,E1869,2021-09-04,,active,94000,CC-110
+E1908,Liam Elkin,liam.elkin@corvane.example,966356107,1964-08-11,IT,IT Administrator,Tel Aviv,E1877,2019-03-10,,active,100000,CC-110
+E1909,Nina Wolff,nina.wolff@corvane.example,930974498,1965-02-12,IT,IT Manager,New York,E1881,2023-06-22,,active,120500,CC-110
+E1910,Maya Sato,maya.sato@corvane.example,998177653,1976-07-20,IT,IT Administrator,Tel Aviv,E1860,2023-11-23,,active,114000,CC-110
+E1911,Felix Barak,felix.barak@corvane.example,966713331,1979-01-17,Data & Analytics,BI Developer,Berlin,E1913,2020-04-29,,active,116500,CC-120
+E1912,Dina Adler,dina.adler@corvane.example,976858472,2001-06-11,Data & Analytics,Data Analyst,Tel Aviv,E1918,2022-12-22,2026-05-23,leaver,166000,CC-120
+E1913,Hugo Navarro,hugo.navarro@corvane.example,992402354,2001-01-05,Data & Analytics,Analytics Manager,Tel Aviv,E1938,2026-01-28,,active,108500,CC-120
+E1914,Uma Levin,uma.levin@corvane.example,988807681,1991-01-03,Data & Analytics,Data Analyst,New York,E1913,2025-05-14,2026-10-16,leaver,141500,CC-120
+E1915,Liam Navarro,liam.navarro@corvane.example,908795719,1993-06-20,Data & Analytics,Data Analyst,Remote,E1952,2022-11-15,,active,165000,CC-120
+E1916,Theo Gonen,theo.gonen@corvane.example,984491852,1967-03-16,Data & Analytics,Data Engineer,London,E1952,2025-03-20,,active,113500,CC-120
+E1917,Noah Adler,noah.adler@corvane.example,932240013,1987-04-20,Data & Analytics,BI Developer,Remote,E1918,2023-11-09,,active,136500,CC-120
+E1918,Ivy Adler,ivy.adler@corvane.example,985522804,1970-11-06,Data & Analytics,Analytics Manager,Remote,E1940,2018-11-22,,active,157500,CC-120
+E1919,Samuel Gonen,samuel.gonen@corvane.example,998948889,1966-05-10,Data & Analytics,BI Developer,Berlin,E1940,2020-12-06,,active,91000,CC-120
+E1920,Maya Ullman,maya.ullman@corvane.example,945786093,2000-09-16,Data & Analytics,Data Analyst,London,E1913,2021-08-03,,active,123000,CC-120
+E1921,Julia Carmi,julia.carmi@corvane.example,958712952,1981-04-20,Data & Analytics,BI Developer,London,E1940,2021-06-14,,active,84000,CC-120
+E1922,Theo Mizrahi,theo.mizrahi@corvane.example,933367880,1982-06-18,Data & Analytics,BI Developer,London,E1925,2026-01-01,,active,148000,CC-120
+E1923,Felix Lund,felix.lund@corvane.example,909035065,1993-08-11,Data & Analytics,Data Engineer,London,E1918,2023-03-20,,active,167500,CC-120
+E1924,Vera Farah,vera.farah@corvane.example,975194135,1968-07-16,Data & Analytics,Data Engineer,London,E1913,2025-01-05,,active,85000,CC-120
+E1925,Simon Farah,simon.farah@corvane.example,915404958,1970-11-17,Data & Analytics,Analytics Manager,London,E1940,2023-11-04,,active,182000,CC-120
+E1926,Priya Lund,priya.lund@corvane.example,971640990,1988-10-05,Data & Analytics,Data Engineer,Tel Aviv,E1913,2024-10-18,,on_leave,160500,CC-120
+E1927,Kai Carmi,kai.carmi@corvane.example,931354195,1974-11-01,Data & Analytics,Data Analyst,Berlin,E1918,2026-03-25,,active,88500,CC-120
+E1928,Gal Duarte,gal.duarte@corvane.example,929645976,1969-02-22,Data & Analytics,Data Analyst,London,E1938,2021-06-28,,active,163500,CC-120
+E1929,Maya Tal,maya.tal@corvane.example,970263257,1968-09-06,Data & Analytics,Data Analyst,Tel Aviv,E1938,2019-06-04,,active,163500,CC-120
+E1930,Oren Yamada,oren.yamada@corvane.example,906336003,1982-06-07,Data & Analytics,Data Engineer,Tel Aviv,E1925,2022-01-20,,active,99000,CC-120
+E1931,Ari Sato,ari.sato@corvane.example,984523936,1968-03-01,Data & Analytics,Data Analyst,London,E1913,2022-10-28,,active,100000,CC-120
+E1932,Omar Peretz,omar.peretz@corvane.example,978748010,1975-09-21,Data & Analytics,Data Analyst,Remote,E1940,2022-09-16,,active,104500,CC-120
+E1933,Omar Barak,omar.barak@corvane.example,997403068,1996-11-08,Data & Analytics,BI Developer,Tel Aviv,E1925,2026-02-17,,active,139500,CC-120
+E1934,Elias Ullman,elias.ullman@corvane.example,998909469,1988-01-17,Data & Analytics,BI Developer,Tel Aviv,E1918,2021-10-08,,active,120000,CC-120
+E1935,Lena Stern,lena.stern@corvane.example,915705230,1992-05-17,Data & Analytics,BI Developer,New York,E1938,2018-09-18,,active,99500,CC-120
+E1936,Ravi Levin,ravi.levin@corvane.example,997479431,1972-02-25,Data & Analytics,Data Engineer,New York,E1952,2022-10-10,,active,138500,CC-120
+E1937,Alma Yamada,alma.yamada@corvane.example,916552490,1965-04-27,Data & Analytics,Data Analyst,New York,E1918,2019-03-18,,active,129000,CC-120
+E1938,Erik Fischer,erik.fischer@corvane.example,949148993,1995-04-22,Data & Analytics,Analytics Manager,New York,,2025-11-01,,active,113000,CC-120
+E1939,Yara Rosen,yara.rosen@corvane.example,979266814,1998-01-17,Data & Analytics,BI Developer,New York,E1940,2021-07-28,,active,95500,CC-120
+E1940,Simon Ilan,simon.ilan@corvane.example,953825221,1967-02-06,Data & Analytics,Analytics Manager,Berlin,E1952,2025-10-05,,active,183000,CC-120
+E1941,Noa Dahan,noa.dahan@corvane.example,909154718,1976-02-19,Data & Analytics,BI Developer,Berlin,E1940,2019-10-02,,active,162500,CC-120
+E1942,Elias Mendes,elias.mendes@corvane.example,981293996,1988-03-23,Data & Analytics,BI Developer,Tel Aviv,E1913,2024-07-13,,active,84000,CC-120
+E1943,Marco Ilan,marco.ilan@corvane.example,972741342,1971-02-05,Data & Analytics,Data Analyst,London,E1913,2020-01-06,,active,140000,CC-120
+E1944,Lena Fischer,lena.fischer@corvane.example,975471459,2001-11-05,Data & Analytics,Data Engineer,Tel Aviv,E1940,2020-12-12,,active,156000,CC-120
+E1945,Lena Duarte,lena.duarte@corvane.example,995087715,1971-05-21,Data & Analytics,Data Analyst,New York,E1918,2018-06-24,,active,102000,CC-120
+E1946,Jonas Mendes,jonas.mendes@corvane.example,954881660,1981-06-17,Data & Analytics,Data Analyst,New York,E1913,2026-02-05,,active,85000,CC-120
+E1947,Alma Weiss,alma.weiss@corvane.example,942406075,1962-03-26,Data & Analytics,Data Engineer,New York,E1940,2019-04-08,,active,109000,CC-120
+E1948,Noa Amar,noa.amar@corvane.example,902827955,1983-10-19,Data & Analytics,Data Analyst,London,E1913,2024-12-05,,active,137500,CC-120
+E1949,Lior Yamada,lior.yamada@corvane.example,959303462,1973-11-25,Data & Analytics,BI Developer,Tel Aviv,E1918,2024-01-19,,active,105500,CC-120
+E1950,Marco Tal,marco.tal@corvane.example,930857420,1998-12-28,Data & Analytics,Data Analyst,Tel Aviv,E1925,2023-05-03,,active,167000,CC-120
+E1951,Ravi Gold,ravi.gold6@corvane.example,970583662,1978-03-11,Data & Analytics,Data Engineer,Berlin,E1952,2023-11-06,,active,129500,CC-120
+E1952,Vera Yamada,vera.yamada@corvane.example,954820718,1985-06-05,Data & Analytics,Analytics Manager,London,E1913,2022-04-03,,active,130000,CC-120
+E1953,Liam Carmi,liam.carmi@corvane.example,963140157,1977-01-28,Data & Analytics,Data Engineer,Berlin,E1913,2019-03-11,,active,122500,CC-120
+E1954,Ari Jansen,ari.jansen@corvane.example,937069227,1998-03-28,Data & Analytics,Data Analyst,Tel Aviv,E1938,2022-04-05,,active,147500,CC-120
+E1955,Shira Levin,shira.levin@corvane.example,940874415,1986-11-22,Data & Analytics,Data Engineer,London,E1913,2021-03-18,,active,136000,CC-120
+E1956,Lior Rahav,lior.rahav@corvane.example,960718021,1969-09-17,Data & Analytics,Data Engineer,Tel Aviv,E1952,2025-10-23,,active,132000,CC-120
+E1957,Shira Jansen,shira.jansen@corvane.example,928221001,1971-09-09,Data & Analytics,Data Engineer,London,E1918,2025-09-15,,active,120000,CC-120
+E1958,Lucia Haddad,lucia.haddad@corvane.example,983041054,1992-02-03,Data & Analytics,Data Analyst,Remote,E1913,2022-05-15,,active,114500,CC-120
+E1959,Leo Fischer,leo.fischer@corvane.example,945852168,1965-04-05,Data & Analytics,Data Engineer,Tel Aviv,E1925,2022-04-15,,active,127500,CC-120
+E1960,Liam Weiss,liam.weiss@corvane.example,920131869,1969-07-11,Data & Analytics,BI Developer,London,E1940,2020-10-25,,active,95500,CC-120
+E1961,Hugo Levin,hugo.levin@corvane.example,906550900,1975-05-11,Data & Analytics,BI Developer,Tel Aviv,E1913,2025-10-10,,active,97000,CC-120
+E1962,Caleb Amar,caleb.amar@corvane.example,995625241,1975-01-10,Data & Analytics,Data Analyst,Remote,E1938,2025-10-24,,on_leave,90000,CC-120
+E1963,Avery Oz,avery.oz7@corvane.example,969386838,1977-09-13,Data & Analytics,Data Engineer,Tel Aviv,E1940,2025-06-30,,active,86000,CC-120
+E1964,Noah Peretz,noah.peretz@corvane.example,907250047,1964-02-11,Data & Analytics,Data Analyst,Tel Aviv,E1940,2018-05-25,2026-05-31,leaver,110000,CC-120
+E1965,Sofia Weiss,sofia.weiss@corvane.example,908130636,1976-06-14,Data & Analytics,Data Analyst,Remote,E1952,2018-07-02,,active,160500,CC-120
+E1966,Omar Vidal,omar.vidal@corvane.example,964230817,1971-09-20,Data & Analytics,Data Analyst,New York,E1940,2023-08-13,,active,103500,CC-120
+E1967,Noah Ullman,noah.ullman@corvane.example,926444225,1983-10-13,Data & Analytics,Data Engineer,New York,E1913,2019-03-27,,active,101000,CC-120
+E1968,Mira Elkin,mira.elkin@corvane.example,979934304,1967-01-16,Data & Analytics,Data Engineer,Tel Aviv,E1925,2022-03-09,,active,119500,CC-120
+E1969,Bea Eriksen,bea.eriksen@corvane.example,953085016,1993-11-11,Data & Analytics,Data Engineer,Tel Aviv,E1952,2025-11-08,,active,166500,CC-120
+E1970,Ella Mizrahi,ella.mizrahi@corvane.example,918960436,1995-03-16,Data & Analytics,Data Analyst,New York,E1952,2023-04-06,,active,139500,CC-120
+E1971,Ella Mendes,ella.mendes@corvane.example,992329508,1983-02-22,HR,HR Manager,Tel Aviv,,2021-11-22,,active,83000,CC-500
+E1972,Jonas Navarro,jonas.navarro@corvane.example,912262243,1972-07-17,HR,People Operations Specialist,New York,E1985,2022-02-15,,on_leave,122500,CC-500
+E1973,Julia Holm,julia.holm@corvane.example,908251663,1963-01-19,HR,Recruiter,Tel Aviv,E2001,2021-04-06,,active,87000,CC-500
+E1974,Paula Amar,paula.amar@corvane.example,962796017,1991-09-12,HR,People Operations Specialist,Tel Aviv,E2001,2023-01-08,,active,113000,CC-500
+E1975,Erik Jansen,erik.jansen@corvane.example,937406981,1999-06-05,HR,HR Business Partner,Berlin,E1971,2019-10-11,,active,120000,CC-500
+E1976,Zoe Quint,zoe.quint@corvane.example,978838373,1963-07-15,HR,HR Business Partner,Remote,E1971,2018-10-18,,active,77000,CC-500
+E1977,Keren Gonen,keren.gonen@corvane.example,976910737,1975-11-17,HR,People Operations Specialist,Tel Aviv,E1971,2019-03-28,,active,96500,CC-500
+E1978,Julia Rahav,julia.rahav@corvane.example,966860074,1970-02-06,HR,Recruiter,Tel Aviv,E1971,2023-03-30,,active,103500,CC-500
+E1979,Clara Amar,clara.amar@corvane.example,996124806,1978-02-03,HR,People Operations Specialist,Tel Aviv,E2003,2018-03-13,,active,121500,CC-500
+E1980,Quinn Peretz,quinn.peretz@corvane.example,991013376,1996-10-07,HR,HR Business Partner,New York,E1971,2025-07-28,,active,126000,CC-500
+E1981,Gal Vance,gal.vance@corvane.example,951374883,1992-05-10,HR,HR Manager,Tel Aviv,E1985,2023-07-27,,active,85500,CC-500
+E1982,Daniel Yamada,daniel.yamada@corvane.example,922364229,1964-08-19,HR,HR Business Partner,Tel Aviv,E1985,2019-03-19,,active,104500,CC-500
+E1983,Jordan Lund,jordan.lund@corvane.example,968614727,1975-05-19,HR,HR Business Partner,Berlin,E1981,2026-07-30,,active,102500,CC-500
+E1984,Sofia Amar,sofia.amar@corvane.example,948647946,1976-09-14,HR,HR Business Partner,Tel Aviv,E1999,2020-01-27,,active,115000,CC-500
+E1985,Rina Rahav,rina.rahav@corvane.example,996167367,1994-11-06,HR,HR Manager,Berlin,E1995,2018-11-26,,active,88000,CC-500
+E1986,Gal Mizrahi,gal.mizrahi@corvane.example,978127421,1985-01-24,HR,HR Business Partner,New York,E1981,2026-10-31,,active,101500,CC-500
+E1987,Nina Duarte,nina.duarte@corvane.example,954941316,1981-11-05,HR,Recruiter,Tel Aviv,E2003,2021-11-06,,active,69000,CC-500
+E1988,Nina Okafor,nina.okafor@corvane.example,901911602,1962-11-03,HR,Recruiter,Tel Aviv,E1981,2021-08-15,,active,95000,CC-500
+E1989,Elias Ilan,elias.ilan@corvane.example,942644113,1963-03-14,HR,People Operations Specialist,London,E1971,2023-02-13,,active,67500,CC-500
+E1990,Amir Lund,amir.lund@corvane.example,960394831,1967-05-08,HR,HR Business Partner,New York,E1995,2024-09-09,,on_leave,67500,CC-500
+E1991,Ella Dahan,ella.dahan@corvane.example,949092258,2002-06-23,HR,People Operations Specialist,London,E1971,2022-11-17,,active,88500,CC-500
+E1992,Oren Sato,oren.sato@corvane.example,982636540,2000-11-12,HR,People Operations Specialist,Tel Aviv,E1971,2025-01-23,,active,111500,CC-500
+E1993,Liam Dahan,liam.dahan@corvane.example,950142034,1989-08-18,HR,HR Business Partner,Tel Aviv,E2001,2022-09-04,,active,76500,CC-500
+E1994,Elias Gonen,elias.gonen@corvane.example,999336571,1984-08-04,HR,Recruiter,Tel Aviv,E1985,2020-08-12,,active,73000,CC-500
+E1995,Nadia Rosen,nadia.rosen@corvane.example,955223029,1975-09-03,HR,HR Manager,New York,E1971,2019-06-29,,active,138500,CC-500
+E1996,Liam Oz,liam.oz@corvane.example,924066178,1963-05-07,HR,HR Business Partner,New York,E1999,2018-06-19,,active,118000,CC-500
+E1997,Ethan Quint,ethan.quint@corvane.example,952955839,1994-03-08,HR,People Operations Specialist,London,E1981,2023-04-17,,active,118500,CC-500
+E1998,Omar Eriksen,omar.eriksen@corvane.example,933292047,1988-09-20,HR,Recruiter,London,E1995,2020-02-17,,active,108500,CC-500
+E1999,Bea Wolff,bea.wolff@corvane.example,971536271,1996-09-23,HR,HR Manager,Tel Aviv,E1981,2019-07-18,,active,123000,CC-500
+E2000,Paula Lund,paula.lund@corvane.example,955723994,1966-09-12,HR,HR Business Partner,Remote,E2003,2022-07-18,,active,105000,CC-500
+E2001,Kai Rosen,kai.rosen@corvane.example,940658099,1968-10-28,HR,HR Manager,Berlin,E2003,2025-01-23,,active,64500,CC-500
+E2002,Ravi Gonen,ravi.gonen@corvane.example,995365418,1986-01-08,HR,People Operations Specialist,Berlin,E2003,2022-03-08,2026-05-10,leaver,111500,CC-500
+E2003,Lena Ullman,lena.ullman@corvane.example,913182408,1964-10-09,HR,HR Manager,Tel Aviv,E1981,2021-09-14,,active,71500,CC-500
+E2004,Omar Haddad,omar.haddad@corvane.example,912215225,1980-01-10,HR,HR Business Partner,Remote,E1995,2025-07-05,,active,66500,CC-500
+E2005,Rina Duarte,rina.duarte@corvane.example,995569324,1972-10-15,HR,HR Business Partner,Tel Aviv,E1981,2023-08-14,2026-10-21,leaver,72500,CC-500
+E2006,Ella Wolff,ella.wolff@corvane.example,986838035,1962-11-28,HR,People Operations Specialist,New York,E1971,2019-09-21,,active,95500,CC-500
+E2007,Nina Navarro,nina.navarro@corvane.example,973456619,1983-04-19,HR,Recruiter,Berlin,E1999,2026-03-21,,active,108500,CC-500
+E2008,Liam Haddad,liam.haddad@corvane.example,947706420,1966-06-20,HR,People Operations Specialist,Remote,E1995,2026-10-26,,active,75000,CC-500
+E2009,Owen Katz,owen.katz@corvane.example,968599746,1974-05-26,HR,HR Business Partner,Tel Aviv,E1981,2022-03-13,2025-08-06,leaver,114500,CC-500
+E2010,Uma Okafor,uma.okafor@corvane.example,973602196,1977-08-01,HR,HR Business Partner,New York,E1999,2020-06-18,,active,73000,CC-500
+E2011,Wes Yamada,wes.yamada@corvane.example,925300147,1987-11-18,Legal,Legal Counsel,Tel Aviv,,2023-06-07,,on_leave,119000,CC-510
+E2012,Ella Gold,ella.gold@corvane.example,952776920,1966-12-06,Legal,Legal Counsel,Tel Aviv,E2011,2019-04-15,,active,169000,CC-510
+E2013,Mira Gold,mira.gold@corvane.example,901871988,1992-11-16,Legal,Legal Counsel,Remote,E2011,2021-01-12,,active,92500,CC-510
+E2014,Owen Weiss,owen.weiss7@corvane.example,965346059,1988-11-23,Legal,Legal Counsel,Berlin,E2011,2021-06-20,,active,105500,CC-510
+E2015,Noah Mizrahi,noah.mizrahi@corvane.example,958789414,2000-11-19,Legal,Paralegal,Tel Aviv,E2011,2022-01-24,,active,111500,CC-510
+E2016,Marco Mizrahi,marco.mizrahi@corvane.example,987169240,1999-02-15,Legal,Legal Counsel,Tel Aviv,E2011,2019-07-29,,active,181000,CC-510
+E2017,Oren Torres,oren.torres@corvane.example,980808364,1964-04-24,Legal,Paralegal,New York,E2011,2021-10-29,,active,164000,CC-510
+E2018,Caleb Kessler,caleb.kessler@corvane.example,907079149,1989-01-27,Legal,Compliance Officer,New York,E2011,2018-11-10,,active,159500,CC-510
+E2019,Erik Gonen,erik.gonen7@corvane.example,908471956,1994-06-27,Legal,Compliance Officer,Tel Aviv,E2011,2026-01-30,,active,158000,CC-510
+E2020,Lucia Cohen,lucia.cohen@corvane.example,966820300,1987-04-16,Legal,Compliance Officer,Remote,E2011,2020-03-11,,active,169500,CC-510
+E2021,Yara Barak,yara.barak@corvane.example,981610942,1970-12-10,Legal,Paralegal,London,E2011,2025-06-03,2025-09-24,leaver,162000,CC-510
+E2022,Tariq Lund,tariq.lund@corvane.example,905297362,1963-10-11,Legal,Paralegal,Tel Aviv,E2011,2023-03-12,,active,131500,CC-510
+E2023,Marco Lund,marco.lund@corvane.example,903933596,1962-10-27,Legal,Paralegal,Tel Aviv,E2011,2023-09-28,,active,97000,CC-510
+E2024,Leo Mendes,leo.mendes@corvane.example,990783466,2002-06-10,Legal,Legal Counsel,New York,E2011,2020-11-26,,active,191000,CC-510
+E2025,Dina Farah,dina.farah@corvane.example,998542914,1999-01-03,Legal,Legal Counsel,Berlin,E2011,2021-07-04,,active,97000,CC-510
+E2026,Noa Weiss,noa.weiss@corvane.example,962695789,2002-11-28,Legal,Legal Counsel,New York,E2011,2025-05-16,,active,155000,CC-510
+E2027,Omar Farah,omar.farah@corvane.example,930530605,1987-08-04,Legal,Compliance Officer,Tel Aviv,E2011,2018-11-08,,active,134500,CC-510
+E2028,Kai Yamada,kai.yamada8@corvane.example,991795022,1968-04-07,Legal,Compliance Officer,New York,E2011,2026-02-21,2026-03-23,leaver,161500,CC-510
+E2029,Lucia Yamada,lucia.yamada@corvane.example,970141396,1993-02-23,Legal,Compliance Officer,New York,E2011,2026-07-01,2026-07-31,leaver,175500,CC-510
+E2030,Avery Tal,avery.tal@corvane.example,949071658,1988-04-01,Legal,Legal Counsel,Tel Aviv,E2011,2022-09-21,,active,133500,CC-510
+E2031,Shira Yamada,shira.yamada@corvane.example,999738131,2001-01-23,Legal,Compliance Officer,London,E2011,2022-09-29,,active,116000,CC-510
+E2032,Ines Farah,ines.farah@corvane.example,939835542,1989-03-27,Legal,Paralegal,Tel Aviv,E2011,2021-07-15,,active,111000,CC-510
+E2033,Kai Sato,kai.sato@corvane.example,911952794,1969-05-14,Legal,Paralegal,Remote,E2011,2026-09-07,,active,139500,CC-510
+E2034,Avery Gonen,avery.gonen@corvane.example,946553393,1990-04-21,Legal,Compliance Officer,Tel Aviv,E2011,2019-10-27,,active,152500,CC-510
+E2035,Paula Peretz,paula.peretz@corvane.example,980378889,1983-03-03,Legal,Compliance Officer,New York,E2011,2023-09-24,,active,160500,CC-510

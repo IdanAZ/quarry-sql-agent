@@ -1,6 +1,6 @@
 // Quarry verification: functional, governance, accessibility (axe-core), tooltips, layout (1440 + 390), offline, console.
 // Usage: node verify.mjs [baseURL]   (default http://localhost:8630/)
-import puppeteer from 'puppeteer-core';
+import puppeteer from '/workspace/triage_web/verify/node_modules/puppeteer-core/lib/puppeteer/puppeteer-core.js';
 import fs from 'fs';
 const BASE = process.argv[2] || 'http://localhost:8630/'; const ORIGIN = new URL(BASE).origin;
 const AXE = fs.readFileSync(new URL('./node_modules/axe-core/axe.min.js', import.meta.url), 'utf8');
@@ -12,7 +12,7 @@ async function open(w) {
   const p = await b.newPage(); await p.setViewport(w === 390 ? { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { width: 1440, height: 900 });
   p.logs = []; p.ext = [];
   p.on('console', m => { if (['error', 'warn', 'warning'].includes(m.type())) p.logs.push(m.type() + ': ' + m.text()); }); p.on('pageerror', e => p.logs.push('pageerror: ' + e.message));
-  p.on('request', r => { const u = r.url(); if (!u.startsWith(ORIGIN) && !u.startsWith('blob:') && !u.startsWith('data:') && !/^https:\/\/cdn\.jsdelivr\.net\/npm\/(@duckdb\/duckdb-wasm|apache-arrow|tslib|flatbuffers)@\d+\.\d+\.\d+\//.test(u)) p.ext.push(u); });
+  p.on('request', r => { const u = r.url(); if (!u.startsWith(ORIGIN) && !u.startsWith('blob:') && !u.startsWith('data:') && !u.startsWith('https://portfolio-pulse.plaincalc.workers.dev/') && !/^https:\/\/cdn\.jsdelivr\.net\/npm\/(@duckdb\/duckdb-wasm|apache-arrow|tslib|flatbuffers)@\d+\.\d+\.\d+\//.test(u)) p.ext.push(u); });
   await p.evaluateOnNewDocument(() => localStorage.clear());
   await p.goto(BASE + '#/overview'); await p.waitForFunction(() => DB.ready || DB.err, { timeout: 90000 }); await sl(400); return p;
 }
@@ -103,7 +103,7 @@ await p.click('.fin-recap [data-jump="3"]'); await sl(500); ok(await p.evaluate(
 await p.evaluate(() => { SCN.i = 9; scnRender(); }); await sl(600); await go(p, fin.aud[2], 800); ok(await p.$eval('.facts', e => /G1/.test(e.textContent)).catch(() => false), 'finale audit link opens the blocked DELETE record');
 await go(p, '#/scenario', 1200); await p.evaluate(() => { scnStop(); SCN.i = 9; scnRender(); }); await sl(600); await p.click('#finTry'); await sl(2200); ok(await p.evaluate(() => location.hash.startsWith('#/ask/leavers_active')) && await p.$eval('.obar.ok', () => true).catch(() => false), 'Try it yourself opens Ask with the question answered');
 await go(p, '#/scenario', 1200); await p.evaluate(() => { SCN.i = 0; scnPlay(); }); await sl(6000); ok(await p.evaluate(() => SCN.i >= 1 && SCN.playing), 'scenario auto-plays'); await p.evaluate(() => scnStop());
-ok(p.ext.length === 0, 'no third-party requests except version-pinned DuckDB-WASM (and its 3 dependencies) on jsDelivr: ' + p.ext.slice(0, 3).join(', '));
+ok(p.ext.length === 0, 'no third-party requests except version-pinned DuckDB-WASM (and its 3 dependencies) on jsDelivr and the portfolio-pulse analytics Worker: ' + p.ext.slice(0, 3).join(', '));
 ok(p.logs.length === 0, 'desktop console clean: ' + p.logs.slice(0, 5).join(' | '));
 await p.close();
 /* ===== reduced motion ===== */
